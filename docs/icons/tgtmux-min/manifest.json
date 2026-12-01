@@ -1,0 +1,165 @@
+{
+  "generated": "2026-11-14",
+  "sprite": "tgtmux-sprite.webp",
+  "cell": 32,
+  "grid": {
+    "cols": 11,
+    "rows": 2
+  },
+  "size": {
+    "width": 352,
+    "height": 64
+  },
+  "order": [
+    "codex",
+    "claude",
+    "deepseek",
+    "opencode",
+    "qwen",
+    "kimi",
+    "glm",
+    "lmstudio",
+    "omlx",
+    "gpu",
+    "generic"
+  ],
+  "theme_rows": {
+    "light": 0,
+    "dark": 1
+  },
+  "signs": {
+    "codex": {
+      "col": 0,
+      "rows": {
+        "light": 0,
+        "dark": 1
+      },
+      "fallback": {
+        "light": "codex_light_32.webp",
+        "dark": "codex_dark_32.webp"
+      }
+    },
+    "claude": {
+      "col": 1,
+      "rows": {
+        "light": 0,
+        "dark": 1
+      },
+      "fallback": {
+        "light": "claude_light_32.webp",
+        "dark": "claude_dark_32.webp"
+      }
+    },
+    "deepseek": {
+      "col": 2,
+      "rows": {
+        "light": 0,
+        "dark": 1
+      },
+      "fallback": {
+        "light": "deepseek_light_32.webp",
+        "dark": "deepseek_dark_32.webp"
+      }
+    },
+    "opencode": {
+      "col": 3,
+      "rows": {
+        "light": 0,
+        "dark": 1
+      },
+      "fallback": {
+        "light": "opencode_light_32.webp",
+        "dark": "opencode_dark_32.webp"
+      }
+    },
+    "qwen": {
+      "col": 4,
+      "rows": {
+        "light": 0,
+        "dark": 1
+      },
+      "fallback": {
+        "light": "qwen_light_32.webp",
+        "dark": "qwen_dark_32.webp"
+      }
+    },
+    "kimi": {
+      "col": 5,
+      "rows": {
+        "light": 0,
+        "dark": 1
+      },
+      "fallback": {
+        "light": "kimi_light_32.webp",
+        "dark": "kimi_dark_32.webp"
+      }
+    },
+    "glm": {
+      "col": 6,
+      "rows": {
+        "light": 0,
+        "dark": 1
+      },
+      "fallback": {
+        "light": "glm_light_32.webp",
+        "dark": "glm_dark_32.webp"
+      }
+    },
+    "lmstudio": {
+      "col": 7,
+      "rows": {
+        "light": 0,
+        "dark": 1
+      },
+      "fallback": {
+        "light": "lmstudio_light_32.webp",
+        "dark": "lmstudio_dark_32.webp"
+      }
+    },
+    "omlx": {
+      "col": 8,
+      "rows": {
+        "light": 0,
+        "dark": 1
+      },
+      "fallback": {
+        "light": "omlx_light_32.webp",
+        "dark": "omlx_dark_32.webp"
+      }
+    },
+    "gpu": {
+      "col": 9,
+      "rows": {
+        "light": 0,
+        "dark": 1
+      },
+      "fallback": {
+        "light": "gpu_light_32.webp",
+        "dark": "gpu_dark_32.webp"
+      }
+    },
+    "generic": {
+      "col": 10,
+      "rows": {
+        "light": 0,
+        "dark": 1
+      },
+      "fallback": {
+        "light": "generic_light_32.webp",
+        "dark": "generic_dark_32.webp"
+      }
+    }
+  },
+  "lossless": true,
+  "format": "WebP lossless (cwebp -lossless -z 9 -exact)",
+  "bytes": {
+    "sprite": 1888,
+    "fallback_total": 3800
+  },
+  "checks": {
+    "pixel_equal_22_22": true,
+    "alpha_binary": true,
+    "palette_exact": true,
+    "fallback_equal": true
+  }
+}

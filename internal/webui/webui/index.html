@@ -1,0 +1,705 @@
+<!doctype html>
+<html lang="ru" data-theme="light" data-theme-scheme="light" data-theme-mode="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="godpack-token" content="__GODPACK_TOKEN__">
+  <!--: сервер подставляет сборку и версию статики в каждый
+       ответ (HTML no-store). ?v= bust'ит кэш ассетов между деплоями. -->
+  <meta name="godpack-build" content="__GODPACK_BUILD__">
+  <meta name="godpack-asset-v" content="__GODPACK_ASSET_V__">
+  <title>godpack console</title>
+  <script src="/theme.js?v=__GODPACK_ASSET_V__"></script>
+  <link rel="stylesheet" href="/style.css?v=__GODPACK_ASSET_V__">
+</head>
+<body>
+  <div id="app">
+    <header class="topbar">
+      <div class="brand">
+        <span id="addon-slot-brand"></span>
+        <div>godpack <span>console</span></div>
+      </div>
+      <nav class="tabs" id="tabs" role="tablist">
+        <button type="button" id="tab-overview" class="tab on">Обзор</button>
+        <button type="button" id="tab-sessions" class="tab">Сессии</button>
+        <button type="button" id="tab-pins" class="tab">Пины</button>
+        <button type="button" id="tab-automations" class="tab">Автоматизации</button>
+      </nav>
+      <div class="spacer"></div>
+      <div id="feed" class="feed">фида: —</div>
+      <!--: версия сборки UI — «залипшую» вкладку видно сразу -->
+      <span id="build-badge" class="build-badge" role="status"></span>
+      <button type="button" id="theme-toggle" class="icon-btn topbar-label" title="Переключить тему"><span class="btn-label">Тема</span></button>
+      <button type="button" id="settings-open" class="icon-btn topbar-label" title="Настройки"><span class="btn-label">Настройки</span></button>
+    </header>
+
+    <main id="view-overview" class="overview-view">
+      <div class="overview-inner">
+        <section class="overview-hero">
+          <div class="hero-mascot addon-slot-raw" id="addon-slot-hero"></div>
+          <div class="hero-copy">
+            <h1>Обзор</h1>
+            <div id="ov-sub" class="small muted">Загружаю состояние…</div>
+          </div>
+          <div class="hero-stats">
+            <div class="hero-stat work"><div class="n" id="ov-count-working">—</div><div class="l" id="ov-label-working">работают</div></div>
+            <div class="hero-stat q"><div class="n" id="ov-count-question">—</div><div class="l" id="ov-label-question">ждут ответа</div></div>
+            <div class="hero-stat err"><div class="n" id="ov-count-error">—</div><div class="l" id="ov-label-error">ошибки</div></div>
+            <div class="hero-stat"><div class="n" id="ov-count-done">—</div><div class="l">готово</div></div>
+          </div>
+        </section>
+
+        <section class="stats-row">
+          <div class="stat-card">
+            <div class="label"><span>Действий сегодня</span><span class="muted" id="ov-actions-scope">—</span></div>
+            <div class="value" id="ov-actions">—</div>
+            <div class="sub" id="ov-actions-sub">считаю метрики…</div>
+          </div>
+          <div class="stat-card">
+            <div class="label"><span>Токены input</span><span class="muted">сегодня</span></div>
+            <div class="value" id="ov-tokens-in">—</div>
+            <div class="sub" id="ov-tokens-in-sub">input + cache</div>
+          </div>
+          <div class="stat-card">
+            <div class="label"><span>Токены output</span><span class="muted">сегодня</span></div>
+            <div class="value" id="ov-tokens-out">—</div>
+            <div class="sub" id="ov-tokens-out-sub">output</div>
+          </div>
+          <div class="stat-card">
+            <div class="label"><span>Активных сессий</span><span class="muted">сейчас</span></div>
+            <div class="value" id="ov-active">—</div>
+            <div class="sub" id="ov-active-sub">работа / вопрос / ошибка</div>
+          </div>
+        </section>
+
+        <div id="addon-slot-overview" class="addon-slot"></div>
+
+        <div class="overview-grid">
+          <div class="overview-col">
+            <section class="card panel">
+              <header class="panel-head">
+                <h2>Требуют внимания</h2>
+                <span id="ov-attention-count" class="count">—</span>
+                <span class="panel-right">сначала ошибки и вопросы</span>
+              </header>
+              <div id="ov-attention" class="attention-list"></div>
+            </section>
+
+            <section class="card panel">
+              <header class="panel-head">
+                <h2>Работают сейчас</h2>
+                <span id="ov-working-count" class="count">—</span>
+                <span class="panel-right">активность · длительность · действия · токены</span>
+              </header>
+              <div class="table-wrap">
+                <table class="work-table">
+                  <thead>
+                    <tr><th>Сессия</th><th>Сейчас</th><th class="r">Длит.</th><th class="r">Действ.</th><th class="r">Токены in / out</th><th></th></tr>
+                  </thead>
+                  <tbody id="ov-working"></tbody>
+                </table>
+              </div>
+            </section>
+          </div>
+
+          <div class="overview-col">
+            <section class="card panel">
+              <header class="panel-head"><h2>Статусы</h2><span class="panel-right" id="ov-total">—</span></header>
+              <div id="ov-statuses" class="status-list"></div>
+            </section>
+
+            <section class="card panel">
+              <header class="panel-head"><h2>Недавние результаты</h2><span class="panel-right">все →</span></header>
+              <div id="ov-recent" class="recent-list"></div>
+            </section>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <main id="view-pins" class="overview-view" hidden>
+      <div class="overview-inner">
+        <header class="page-head">
+          <h1>Пины</h1>
+          <div class="page-sub">входы и выходы сессий · провода · живой поток</div>
+        </header>
+        <section class="stats-row">
+          <div class="stat-card">
+            <div class="label"><span>Пинов в каталоге</span><span class="muted" id="pins-scope">—</span></div>
+            <div class="value" id="pins-count">—</div>
+            <div class="sub" id="pins-count-sub">входы и выходы</div>
+          </div>
+          <div class="stat-card">
+            <div class="label"><span>Проводов</span><span class="muted">в памяти</span></div>
+            <div class="value" id="wires-count">—</div>
+            <div class="sub" id="wires-count-sub">включённых — 0</div>
+          </div>
+          <div class="stat-card">
+            <div class="label"><span>Живой поток</span><span class="muted" id="pins-stream-state">—</span></div>
+            <div class="value" id="pins-stream-count">0</div>
+            <div class="sub">событий с момента открытия</div>
+          </div>
+        </section>
+
+        <div class="overview-grid">
+          <div class="overview-col">
+            <section class="card panel">
+              <header class="panel-head">
+                <h2>Каталог</h2>
+                <span class="count" id="pins-catalog-count">—</span>
+                <span class="panel-right">in.* / out.* · провайдеры</span>
+              </header>
+              <div class="table-wrap">
+                <table class="work-table">
+                  <thead>
+                    <tr><th>Пин</th><th>Вид</th><th>Название</th><th>Провайдеры</th></tr>
+                  </thead>
+                  <tbody id="pins-catalog"></tbody>
+                </table>
+              </div>
+            </section>
+
+            <section class="card panel">
+              <header class="panel-head">
+                <h2>Живой поток</h2>
+                <span class="panel-right"><select id="pins-stream-pin" class="search"></select></span>
+              </header>
+              <div id="pins-stream" class="recent-list"></div>
+            </section>
+          </div>
+
+          <div class="overview-col">
+            <section class="card panel">
+              <header class="panel-head">
+                <h2>Провода</h2>
+                <span class="count" id="wires-badge">—</span>
+                <span class="panel-right">
+                  <button type="button" id="wire-export" class="ghost">Экспорт</button>
+                  <button type="button" id="wire-import" class="ghost">Импорт</button>
+                  <input type="file" id="wire-import-file" accept="application/json,.json" hidden>
+                  <button type="button" id="wire-add" class="ghost">+ Провод</button>
+                </span>
+              </header>
+              <div id="wires-list" class="attention-list"></div>
+            </section>
+
+            <section class="card panel" id="wire-editor-panel" hidden>
+              <header class="panel-head">
+                <h2 id="wire-editor-title">Провод</h2>
+                <span class="panel-right"><button type="button" id="wire-save" class="btn">Сохранить</button></span>
+              </header>
+              <div id="wire-form" class="wire-form">
+                <div class="wire-grid">
+                  <label class="settings-row">ID
+                    <input id="wire-id" class="search" type="text" placeholder="my-wire" autocomplete="off">
+                  </label>
+                  <label class="settings-row">Название
+                    <input id="wire-title" class="search" type="text" placeholder="Мой провод" autocomplete="off">
+                  </label>
+                </div>
+                <div class="wire-grid">
+                  <label class="settings-row">Вход
+                    <select id="wire-from" class="search"></select>
+                  </label>
+                  <label class="settings-row">Выход
+                    <select id="wire-to" class="search"></select>
+                  </label>
+                </div>
+                <div class="wire-grid">
+                  <label class="settings-row">Провайдер
+                    <input id="wire-target" class="search" type="text" list="wire-targets" placeholder="все" autocomplete="off">
+                  </label>
+                  <label class="settings-row">Лимит/мин
+                    <input id="wire-max" class="search" type="number" min="0" step="1" placeholder="0 = без лимита">
+                  </label>
+                </div>
+                <div class="wire-checks">
+                  <label class="wire-check"><input type="checkbox" id="wire-enabled" checked> включён</label>
+                  <label class="wire-check"><input type="checkbox" id="wire-replay"> разрешить при replay</label>
+                </div>
+                <div class="wire-section">
+                  <div class="wire-section-head">
+                    <span>Условия (match)</span>
+                    <button type="button" id="wire-match-add" class="btn small ghost">+ условие</button>
+                  </div>
+                  <div id="wire-match-rows" class="wire-rows"></div>
+                </div>
+                <div class="wire-section">
+                  <div class="wire-section-head">
+                    <span>Payload</span>
+                    <button type="button" id="wire-payload-add" class="btn small ghost">+ поле</button>
+                  </div>
+                  <div id="wire-payload-rows" class="wire-rows"></div>
+                </div>
+                <datalist id="wire-targets"></datalist>
+                <datalist id="wire-field-hints">
+                  <option value="payload.event"></option>
+                  <option value="payload.kind"></option>
+                  <option value="payload.status"></option>
+                  <option value="payload.tool"></option>
+                  <option value="harness"></option>
+                  <option value="session"></option>
+                  <option value="source"></option>
+                </datalist>
+              </div>
+              <details class="wire-json">
+                <summary>JSON (для продвинутых)</summary>
+                <textarea id="wire-editor" class="wire-editor" spellcheck="false"></textarea>
+              </details>
+              <div id="wire-error" class="send-status bad" hidden></div>
+            </section>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <main id="view-automations" class="overview-view" hidden>
+      <div class="overview-inner">
+        <header class="page-head">
+          <h1>Автоматизации</h1>
+          <div class="page-sub">расписания · включение/выключение · запуск · удаление</div>
+        </header>
+        <div id="automations-status" class="send-status" role="status" aria-live="polite"></div>
+        <div id="automations-cards" class="automations-list"></div>
+        <section class="card panel" id="notifications-panel">
+          <header class="panel-head">
+            <h2>Уведомления</h2>
+            <span class="count" id="notifications-count">—</span>
+            <span class="panel-right">что уходило в Telegram · последние сверху</span>
+          </header>
+          <div id="notifications-list" class="recent-list"></div>
+        </section>
+      </div>
+    </main>
+
+    <section id="view-sessions" class="sessions-view" hidden>
+      <aside class="sidebar">
+        <div class="sidebar-head">
+          <div class="side-tools">
+            <input id="search" class="search" type="search" placeholder="Поиск: имя, путь или результат" autocomplete="off">
+            <button type="button" id="new-session" class="icon-btn" title="Создать новую сессию">+</button>
+          </div>
+          <div id="search-count" class="search-count" hidden></div>
+          <div id="side-summary" class="side-summary"></div>
+        </div>
+        <div id="session-list" class="session-list" role="list"></div>
+        <div class="side-foot" id="side-foot"></div>
+      </aside>
+
+      <main class="detail">
+        <div id="empty" class="empty">
+          <div class="empty-title">godpack console</div>
+          <div>Выбери сессию слева или открой «Обзор». <span class="muted">⌘K / Ctrl+K — палитра команд, ? — горячие клавиши.</span></div>
+        </div>
+
+        <section id="detail" hidden class="detail-inner">
+          <header class="detail-head">
+            <div class="detail-title">
+              <h1 id="session-name">—</h1>
+              <div id="session-meta" class="meta"></div>
+            </div>
+            <div class="actions">
+              <button type="button" id="schedule-header-open" class="ghost" title="Открыть расписания">Расписания</button>
+              <button type="button" id="inspector-toggle" class="ghost" title="Показать/скрыть инспектор">Инспектор</button>
+              <button type="button" id="stop" class="danger">Stop (Esc)</button>
+              <button type="button" id="refresh">Обновить</button>
+            </div>
+          </header>
+
+          <div id="feed-banner" class="banner" hidden></div>
+          <div id="pending-perms" class="pending" hidden></div>
+          <div id="pending" class="pending" hidden></div>
+          <div id="timeline" class="timeline"></div>
+
+          <form id="composer" class="composer">
+            <div class="composer-box">
+              <textarea id="input" rows="3" placeholder="Сообщение или /команда… (Enter — отправить, Shift+Enter — перенос)" autocomplete="off"></textarea>
+            </div>
+            <div class="composer-row">
+              <div class="slash-bar" aria-label="Быстрые команды"></div>
+              <span id="send-status" class="send-status"></span>
+              <button type="submit" id="send">Отправить</button>
+            </div>
+          </form>
+        </section>
+      </main>
+
+      <aside id="inspector" class="inspector">
+        <div class="inspector-head">
+          <span class="h">Инспектор</span>
+          <button type="button" id="inspector-close" class="icon-btn" title="Свернуть инспектор">›</button>
+        </div>
+
+        <section class="insp-section">
+          <h3>Сессия</h3>
+          <div class="kv">
+            <div class="k">Состояние</div><div class="v" id="insp-state">—</div>
+            <div class="k">Длительность</div><div class="v" id="insp-duration">—</div>
+            <div class="k">Harness</div><div class="v" id="insp-harness">—</div>
+            <div class="k">Backend</div><div class="v" id="insp-backend">—</div>
+            <div class="k">Topic</div><div class="v" id="insp-topic">—</div>
+            <div class="k">Действия</div><div class="v" id="insp-actions">—</div>
+            <div class="k">Путь</div><div class="v" id="insp-path">—</div>
+          </div>
+          <div class="token-grid">
+            <div class="token-box"><div class="n" id="insp-tokens-in">—</div><div class="l">tokens in</div></div>
+            <div class="token-box"><div class="n" id="insp-tokens-out">—</div><div class="l">tokens out</div></div>
+          </div>
+          <div id="insp-cache" class="tiny muted"></div>
+        </section>
+
+        <section class="insp-section">
+          <h3>Действия</h3>
+          <div class="actions-grid">
+            <button type="button" class="action-btn" data-action="pwd" title="/pwd — рабочий каталог">Каталог</button>
+            <button type="button" class="action-btn" data-action="last" title="/last — последний ответ">Ответ</button>
+            <button type="button" class="action-btn" data-action="compact" title="/compact — сжать контекст">Сжать</button>
+            <button type="button" class="action-btn" data-action="context" title="/context — контекст сессии">Контекст</button>
+            <button type="button" class="action-btn" data-action="diff" title="/diff — дифф изменений">Дифф</button>
+            <button type="button" class="action-btn" data-action="stats" title="/stats — статистика">Статистика</button>
+            <button type="button" class="action-btn" data-action="enter">Enter</button>
+            <button type="button" class="action-btn" id="attach">Attach</button>
+            <button type="button" class="action-btn" id="send-file">File/Photo</button>
+            <select id="audio-select" class="backend-select" title="Озвучить последний ответ">
+              <option value="">voice…</option>
+              <option value="audio_short">short</option>
+              <option value="audio_medium">medium</option>
+            </select>
+            <select id="backend-select" class="backend-select" title="Сменить backend и перезапустить сессию">
+              <option value="">backend…</option>
+            </select>
+          </div>
+          <input type="file" id="upload" hidden>
+        </section>
+
+        <section class="insp-section" id="attachments-section">
+          <details id="attachments" class="attachments" hidden>
+            <summary id="attachments-title">Вложения</summary>
+            <div id="attachments-list" class="attachments-list"></div>
+          </details>
+        </section>
+
+        <section class="insp-section">
+          <h3>Расписание</h3>
+          <button type="button" id="insp-schedule-open" class="btn small ghost">Открыть расписания</button>
+          <div class="tiny muted" style="margin-top:6px">список автоматик и запуск вручную</div>
+        </section>
+
+        <div id="addon-slot-inspector" class="addon-slot"></div>
+
+        <section class="insp-section" id="action-output-section" hidden>
+          <div id="action-output" class="action-output inspector-output" hidden>
+            <div class="action-output-head">
+              <span id="action-output-title"></span>
+              <div class="action-output-tools">
+                <button type="button" id="action-output-download" hidden>Скачать</button>
+                <button type="button" id="action-output-close" class="icon-btn" title="Закрыть">×</button>
+              </div>
+            </div>
+            <div id="action-output-text" class="action-output-text"></div>
+            <audio id="action-output-audio" controls hidden></audio>
+          </div>
+        </section>
+      </aside>
+    </section>
+
+    <main id="view-addonpage" class="addonpage-view" hidden></main>
+  </div>
+
+  <div id="settings" class="modal" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="settings-title">
+      <header class="modal-head">
+        <h2 id="settings-title">Настройки</h2>
+        <button type="button" id="settings-close" class="icon-btn" title="Закрыть">×</button>
+      </header>
+      <div class="modal-body">
+        <div class="settings-top-note">Настройки сохраняются сразу после переключения — кнопки «Сохранить» нет.</div>
+        <div class="settings-nav">
+          <input type="search" id="settings-search" class="settings-search" placeholder="Поиск по настройкам…" autocomplete="off">
+          <div class="settings-tabs" id="settings-tabs"></div>
+        </div>
+        <section class="settings-group" data-group="general">
+          <div class="settings-group-title">Общие</div>
+          <section class="settings-section">
+            <h3>Тема</h3>
+            <div id="set-themes" class="theme-choices"></div>
+            <div class="settings-hint">Светлая — по умолчанию для новых браузеров. «Системная» следует теме ОС и переключается на лету.</div>
+          </section>
+          <section class="settings-section">
+            <h3>Стартовый экран</h3>
+            <label class="settings-row">
+              <span>Открывать при запуске</span>
+              <select id="set-start-view" aria-label="Стартовый экран">
+                <option value="overview">Обзор</option>
+                <option value="sessions">Сессии</option>
+              </select>
+            </label>
+            <div class="settings-hint">Маскот — аддон: переключатель в разделе «Аддоны» (хранится в конфиге, не в браузере).</div>
+          </section>
+          <section class="settings-section">
+            <h3>Уведомления</h3>
+            <label class="settings-row">
+              <span>Telegram-уведомления</span>
+              <input type="checkbox" id="set-enabled">
+            </label>
+            <div class="settings-hint">Выключено — Telegram молчит; веб-интерфейс, журнал и автоматизации работают.</div>
+          </section>
+        </section>
+
+        <section class="settings-group" data-group="extensions">
+          <div class="settings-group-title">Расширения</div>
+          <section class="settings-section">
+            <h3>Аддоны</h3>
+            <div id="settings-addons"></div>
+            <div class="settings-hint">Выключенный аддон: его HTTP-ручки отвечают 404, UI-части скрываются; ядро не затрагивается. Хранится в ~/.godpack.json (addons.&lt;id&gt;.enabled).</div>
+          </section>
+          <section class="settings-section">
+            <h3>Расписания</h3>
+            <button type="button" id="schedule-open">Открыть панель расписаний</button>
+          </section>
+        </section>
+
+        <section class="settings-group" data-group="connection">
+          <div class="settings-group-title">Подключение и модели</div>
+          <section class="settings-section">
+            <h3>Backend по умолчанию</h3>
+            <div id="set-default-backend" class="backend-choices" role="radiogroup" aria-label="Backend по умолчанию"></div>
+            <div class="settings-hint">Сервер/API, через который работают новые сессии без явного backend. Активные сессии — после рестарта.</div>
+          </section>
+          <section class="settings-section">
+            <h3>Комментарии к действиям</h3>
+            <label class="settings-row">
+              <span>Показывать заметки 💭</span>
+              <input type="checkbox" id="set-interp">
+            </label>
+            <div id="set-interp-model" class="settings-hint"></div>
+            <div class="settings-hint">Короткие пояснения к действиям Claude — локальная ollama, без внешних запросов.</div>
+          </section>
+          <section class="settings-section">
+            <h3>Авторизация Claude</h3>
+            <button type="button" id="auth-start">Начать авторизацию</button>
+            <button type="button" id="auth-cancel">Отменить</button>
+            <div class="settings-hint">URL и статус появятся в action output (инспектор). Затем вставь код сюда.</div>
+            <div class="settings-row auth-row">
+              <input type="text" id="auth-code" class="auth-code" placeholder="код авторизации" autocomplete="off">
+              <button type="button" id="auth-submit">Отправить код</button>
+            </div>
+          </section>
+        </section>
+
+        <details class="settings-group settings-advanced" data-group="access">
+          <summary>Доступы · для продвинутых</summary>
+          <div class="settings-group-hint">Политика проект → сессия, гранты опасных пинов и внешние токены. Изменения применяются кнопками внутри секции.</div>
+          <section class="settings-section">
+            <h3>Правила и токены</h3>
+            <div id="settings-access"></div>
+          </section>
+        </details>
+
+        <details class="settings-group settings-advanced" data-group="diagnostics">
+          <summary>Дополнительно · диагностика и токены</summary>
+          <div class="settings-group-hint">Технические данные и учёт токенов; не нужны в ежедневной работе.</div>
+          <section class="settings-section">
+            <h3>Локальный инстанс</h3>
+            <div id="settings-instance" class="settings-kv"></div>
+          </section>
+          <section class="settings-section">
+            <h3>Токены</h3>
+            <div class="settings-row">
+              <select id="usage-window">
+                <option value="today">сегодня</option>
+                <option value="7d">7 дней</option>
+                <option value="30d">30 дней</option>
+                <option value="all">всё время</option>
+              </select>
+              <button type="button" id="usage-refresh">Обновить</button>
+            </div>
+            <div id="settings-usage" class="settings-usage">загружаю…</div>
+            <div class="settings-hint">Учёт по API-вызовам из Claude-транскриптов (~/.godpack-logs/usage). in — без кэша, cr — cache_read, cw — cache_write.</div>
+          </section>
+        </details>
+      </div>
+      <footer class="modal-foot">
+        <span id="settings-status" role="status" aria-live="polite"></span>
+      </footer>
+    </div>
+  </div>
+
+  <div id="schedule" class="modal" hidden>
+    <div class="modal-card schedule-card" role="dialog" aria-modal="true" aria-labelledby="schedule-title">
+      <header class="modal-head">
+        <h2 id="schedule-title">Расписания</h2>
+        <button type="button" id="schedule-close" class="icon-btn" title="Закрыть">×</button>
+      </header>
+      <div class="modal-body">
+        <div class="schedule-top">
+          <div>
+            <div id="schedule-context" class="schedule-context">все проекты</div>
+            <label class="schedule-filter"><input type="checkbox" id="schedule-all"> показать все проекты</label>
+          </div>
+          <span id="schedule-status"></span>
+        </div>
+        <div id="schedule-cards" class="schedule-cards"></div>
+        <section class="settings-section">
+          <h3>Добавить автоматику</h3>
+          <div id="schedule-presets" class="schedule-presets" role="group" aria-label="Пресеты автоматик"></div>
+          <div id="schedule-preset-note" class="schedule-preset-note tiny muted" aria-live="polite"></div>
+          <form id="schedule-form" class="schedule-form" novalidate>
+            <div class="schedule-form-grid">
+              <label>Имя
+                <input id="sch-name" required placeholder="morning">
+              </label>
+              <label>Область
+                <select id="sch-scope">
+                  <option value="project">проект</option>
+                  <option value="personal">личная</option>
+                </select>
+              </label>
+              <label id="sch-project-wrap">Проект
+                <input id="sch-project" list="sch-session-names" placeholder="имя сессии/проекта">
+              </label>
+              <label>Время
+                <input type="time" id="sch-at" value="09:00" required>
+              </label>
+              <label>Повтор
+                <select id="sch-days-mode">
+                  <option value="daily">каждый день</option>
+                  <option value="weekdays">пн–пт</option>
+                  <option value="custom">выбрать дни</option>
+                </select>
+              </label>
+            </div>
+            <div id="sch-days-wrap" class="schedule-days" hidden>
+              <label><input type="checkbox" id="sch-day-mon"> пн</label>
+              <label><input type="checkbox" id="sch-day-tue"> вт</label>
+              <label><input type="checkbox" id="sch-day-wed"> ср</label>
+              <label><input type="checkbox" id="sch-day-thu"> чт</label>
+              <label><input type="checkbox" id="sch-day-fri"> пт</label>
+              <label><input type="checkbox" id="sch-day-sat"> сб</label>
+              <label><input type="checkbox" id="sch-day-sun"> вс</label>
+            </div>
+            <div id="schedule-trigger-note" class="schedule-trigger-note tiny" aria-live="polite" hidden>
+              <span id="schedule-trigger-note-text"></span>
+              <button type="button" id="schedule-trigger-reset" class="btn small ghost">Вернуться к time</button>
+            </div>
+            <div class="schedule-action-head">
+              <h4>Действие</h4>
+              <span id="schedule-schema-note" class="tiny muted"></span>
+            </div>
+            <div id="schedule-schema-fields" class="schedule-form-grid"></div>
+            <datalist id="sch-session-names"></datalist>
+            <div id="schedule-validation" class="schedule-validation" aria-live="polite"></div>
+            <div class="schedule-add-row">
+              <span class="tiny muted">Добавит или заменит автоматику с тем же именем.</span>
+              <button type="submit" id="schedule-add">Добавить / заменить</button>
+            </div>
+          </form>
+          <details class="schedule-json-details">
+            <summary>JSON (для продвинутых)</summary>
+            <div id="schedule-json-status" class="schedule-json-status tiny" aria-live="polite"></div>
+            <textarea id="schedule-json" class="schedule-json" rows="8" spellcheck="false" placeholder='{"name":"morning","scope":"project","project":"morning","trigger":{"type":"time","at":"09:00"},"action":{"type":"spawn","session":"morning","workdir":"/path","prompt":"..."}}'></textarea>
+            <div class="schedule-add-row">
+              <span class="tiny muted">Живая синхронизация с формой; правки JSON применяются к полям.</span>
+              <span class="schedule-json-actions">
+                <button type="button" id="schedule-json-apply">Применить JSON</button>
+                <button type="button" id="schedule-json-add">Добавить JSON</button>
+              </span>
+            </div>
+          </details>
+        </section>
+      </div>
+    </div>
+  </div>
+
+  <div id="new-session-modal" class="modal" hidden>
+    <div class="modal-card new-session-card" role="dialog" aria-modal="true" aria-labelledby="ns-title">
+      <header class="modal-head">
+        <h2 id="ns-title">Новая сессия</h2>
+        <button type="button" id="ns-close" class="icon-btn" title="Закрыть">×</button>
+      </header>
+      <form id="ns-form" class="modal-body new-session-form" novalidate>
+        <label class="settings-row">Имя
+          <input id="ns-name" type="text" list="ns-names" placeholder="my-project" autocomplete="off" required>
+        </label>
+        <datalist id="ns-names"></datalist>
+        <label class="settings-row">Путь (опционально)
+          <input id="ns-path" type="text" placeholder="/Users/… или relative" autocomplete="off">
+        </label>
+        <div class="new-session-grid">
+          <label class="settings-row">Backend
+            <select id="ns-backend"></select>
+          </label>
+          <label class="settings-row">Harness
+            <select id="ns-harness">
+              <option value="claudecode">Claude Code</option>
+              <option value="opencode">OpenCode</option>
+              <option value="generic">Generic CLI</option>
+            </select>
+          </label>
+        </div>
+        <label class="settings-row">
+          <span>Создать Telegram-топик</span>
+          <input type="checkbox" id="ns-topic" checked>
+        </label>
+        <div class="settings-hint">Топик нужен для управления из Telegram; без него сессия доступна только в web UI.</div>
+        <div id="ns-error" class="send-status bad" hidden></div>
+      </form>
+      <footer class="modal-foot">
+        <span></span>
+        <div class="new-session-actions">
+          <button type="button" id="ns-cancel" class="ghost">Отмена</button>
+          <button type="submit" form="ns-form" id="ns-create" class="btn primary">Создать</button>
+        </div>
+      </footer>
+    </div>
+  </div>
+
+  <div id="file-view" class="modal" hidden>
+    <div class="modal-card file-view-card" role="dialog" aria-modal="true" aria-labelledby="file-view-title">
+      <header class="modal-head">
+        <h2 id="file-view-title">—</h2>
+        <div class="file-view-actions">
+          <button type="button" id="file-view-md-toggle" hidden>Текст</button>
+          <button type="button" id="file-view-download">Скачать</button>
+          <button type="button" id="file-view-close" class="icon-btn" title="Закрыть">×</button>
+        </div>
+      </header>
+      <div class="modal-body file-view-body">
+        <div id="file-view-status" class="settings-hint"></div>
+        <img id="file-view-img" alt="" hidden>
+        <video id="file-view-video" controls hidden></video>
+        <audio id="file-view-audio" controls hidden></audio>
+        <div id="file-view-markdown" class="file-view-markdown md" hidden></div>
+        <pre id="file-view-text" hidden></pre>
+      </div>
+    </div>
+  </div>
+  <div id="palette" class="modal palette" hidden>
+    <div class="palette-card" role="dialog" aria-modal="true" aria-label="Командная палитра">
+      <input type="search" id="palette-input" class="settings-search palette-input" placeholder="Команда или переход… (↑↓ — выбор, Enter — выполнить)" autocomplete="off">
+      <div id="palette-list" class="palette-list" role="listbox"></div>
+    </div>
+  </div>
+  <div id="shortcuts" class="modal palette" hidden>
+    <div class="palette-card shortcuts-card" role="dialog" aria-modal="true" aria-labelledby="shortcuts-title">
+      <header class="modal-head">
+        <h2 id="shortcuts-title">Горячие клавиши</h2>
+        <button type="button" id="shortcuts-close" class="icon-btn" title="Закрыть">×</button>
+      </header>
+      <div class="shortcuts-list">
+        <div class="sc-row"><kbd>⌘K / Ctrl+K</kbd><span>Командная палитра: переходы, действия, команды сессии</span></div>
+        <div class="sc-row"><kbd>?</kbd><span>Эта справка</span></div>
+        <div class="sc-row"><kbd>/</kbd><span>Поиск по сессиям</span></div>
+        <div class="sc-row"><kbd>Esc</kbd><span>Закрыть палитру/справку/модалку</span></div>
+        <div class="sc-row"><kbd>↑ ↓ Enter</kbd><span>Навигация и запуск в палитре</span></div>
+        <div class="sc-row"><kbd>Enter</kbd><span>Отправить сообщение (в поле ввода)</span></div>
+        <div class="sc-row"><kbd>Shift+Enter</kbd><span>Перенос строки</span></div>
+        <div class="sc-row"><kbd>⌘/Ctrl+Enter</kbd><span>Перенос строки (в поле ввода)</span></div>
+      </div>
+    </div>
+  </div>
+  <div id="toast" class="toast" hidden></div>
+  <script src="/markdown.js?v=__GODPACK_ASSET_V__"></script>
+  <script src="/app.js?v=__GODPACK_ASSET_V__"></script>
+</body>
+</html>

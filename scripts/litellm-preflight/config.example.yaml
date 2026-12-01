@@ -1,0 +1,156 @@
+# LiteLLM preflight config. No secrets: provider keys come
+# from os.environ and are exported by run.sh from ~/.godpack.json.
+#
+# Native /v1/messages passthrough requires LiteLLM >= 1.92:
+#   model_info.supported_endpoints: ["/v1/chat/completions", "/v1/messages"]
+# cache_control_ttl: true preserves 1h TTL; otherwise LiteLLM reduces every
+# cache_control to {"type": "ephemeral"}.
+
+model_list:
+  - model_name: deepseek-flash
+    litellm_params:
+      model: openai/deepseek-flash
+      api_base: https://api.deepseek.com/anthropic
+      api_key: os.environ/DS_API_KEY
+    model_info:
+      supported_endpoints: ["/v1/chat/completions", "/v1/messages"]
+      cache_control_ttl: true
+
+  - model_name: glm-5.1
+    litellm_params:
+      model: openai/glm-5.1
+      api_base: https://api.z.ai/api/anthropic
+      api_key: os.environ/GLM_API_KEY
+    model_info:
+      supported_endpoints: ["/v1/chat/completions", "/v1/messages"]
+      cache_control_ttl: true
+
+  - model_name: glm-4.7-flash
+    litellm_params:
+      model: openai/glm-4.7-flash
+      api_base: https://api.z.ai/api/anthropic
+      api_key: os.environ/GLM_API_KEY
+    model_info:
+      supported_endpoints: ["/v1/chat/completions", "/v1/messages"]
+      cache_control_ttl: true
+
+  - model_name: k3
+    litellm_params:
+      model: openai/k3
+      api_base: https://api.kimi.com/coding
+      api_key: os.environ/KIMI_API_KEY
+    model_info:
+      supported_endpoints: ["/v1/chat/completions", "/v1/messages"]
+      cache_control_ttl: true
+
+  - model_name: kimi-k2.6
+    litellm_params:
+      model: openai/kimi-k2.6
+      api_base: https://api.kimi.com/coding
+      api_key: os.environ/KIMI_API_KEY
+    model_info:
+      supported_endpoints: ["/v1/chat/completions", "/v1/messages"]
+      cache_control_ttl: true
+
+  - model_name: qwen3.7-plus
+    litellm_params:
+      model: openai/qwen3.7-plus
+      api_base: https://token-plan.ap-southeast-1.maas.aliyuncs.com/apps/anthropic
+      api_key: os.environ/QWEN_API_KEY
+    model_info:
+      supported_endpoints: ["/v1/chat/completions", "/v1/messages"]
+      cache_control_ttl: true
+
+  - model_name: qwen/qwen3.8-27b
+    litellm_params:
+      model: openai/qwen/qwen3.8-27b
+      api_base: http://localhost:1234
+      api_key: os.environ/LMSTUDIO_API_KEY
+    model_info:
+      supported_endpoints: ["/v1/chat/completions", "/v1/messages"]
+      cache_control_ttl: true
+
+  - model_name: qwen38-nvfp4
+    litellm_params:
+      model: openai/qwen38-nvfp4
+      api_base: http://127.0.0.1:8003
+      api_key: os.environ/GPU_API_KEY
+    model_info:
+      supported_endpoints: ["/v1/chat/completions", "/v1/messages"]
+      cache_control_ttl: true
+
+  # Local echo upstream for auth/model/TTL/header tests.
+  - model_name: echo-model
+    litellm_params:
+      model: openai/echo-model
+      api_base: http://127.0.0.1:4020
+      api_key: os.environ/ECHO_KEY
+    model_info:
+      supported_endpoints: ["/v1/chat/completions", "/v1/messages"]
+
+  - model_name: echo-ttl
+    litellm_params:
+      model: openai/echo-ttl
+      api_base: http://127.0.0.1:4020
+      api_key: os.environ/ECHO_KEY
+    model_info:
+      supported_endpoints: ["/v1/chat/completions", "/v1/messages"]
+      cache_control_ttl: true
+
+  - model_name: echo-401
+    litellm_params:
+      model: openai/echo-401
+      api_base: http://127.0.0.1:4020
+      api_key: os.environ/ECHO_KEY
+    model_info:
+      supported_endpoints: ["/v1/chat/completions", "/v1/messages"]
+
+  - model_name: echo-429
+    litellm_params:
+      model: openai/echo-429
+      api_base: http://127.0.0.1:4020
+      api_key: os.environ/ECHO_KEY
+    model_info:
+      supported_endpoints: ["/v1/chat/completions", "/v1/messages"]
+
+  - model_name: echo-500
+    litellm_params:
+      model: openai/echo-500
+      api_base: http://127.0.0.1:4020
+      api_key: os.environ/ECHO_KEY
+    model_info:
+      supported_endpoints: ["/v1/chat/completions", "/v1/messages"]
+
+  - model_name: echo-v1
+    litellm_params:
+      model: openai/echo-v1
+      api_base: http://127.0.0.1:4020/v1
+      api_key: os.environ/ECHO_KEY
+    model_info:
+      supported_endpoints: ["/v1/chat/completions", "/v1/messages"]
+
+  - model_name: echo-path
+    litellm_params:
+      model: openai/echo-path
+      api_base: http://127.0.0.1:4020/anthropic
+      api_key: os.environ/ECHO_KEY
+    model_info:
+      supported_endpoints: ["/v1/chat/completions", "/v1/messages"]
+
+  - model_name: slash/model
+    litellm_params:
+      model: openai/slash/model
+      api_base: http://127.0.0.1:4020
+      api_key: os.environ/ECHO_KEY
+    model_info:
+      supported_endpoints: ["/v1/chat/completions", "/v1/messages"]
+
+litellm_settings:
+  # /metrics is 404 without the Prometheus callback on 1.110.2.
+  callbacks: ["prometheus"]
+
+general_settings:
+  master_key: os.environ/LITELLM_MASTER_KEY
+  # Claude Code sends anthropic-beta per request; without this LiteLLM drops it
+  # (anthropic-version stays 2023-06-01 unless x-pass-anthropic-version is used).
+  forward_client_headers_to_llm_api: true

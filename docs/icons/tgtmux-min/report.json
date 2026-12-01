@@ -1,0 +1,169 @@
+{
+  "generated": "2026-11-14",
+  "source": "assets/icons/tgtmux/*_32.png (22 files, 7105 bytes)",
+  "sprite": {
+    "file": "tgtmux-sprite.webp",
+    "bytes": 1888,
+    "size": [
+      352,
+      64
+    ]
+  },
+  "fallback": {
+    "files": 22,
+    "bytes": 3800
+  },
+  "checks": {
+    "cells": {
+      "codex_light": {
+        "equal": true,
+        "alpha_ok": true,
+        "palette_ok": true,
+        "sha256": "52aa1a2b8b36c15f9dacc9b475ffbaadf64c9d8d59341dadaf4333c200b30f81"
+      },
+      "claude_light": {
+        "equal": true,
+        "alpha_ok": true,
+        "palette_ok": true,
+        "sha256": "21ed09eafd62be65f71a4eddc0211ad70569791541e84267483ae97e0a3cecf9"
+      },
+      "deepseek_light": {
+        "equal": true,
+        "alpha_ok": true,
+        "palette_ok": true,
+        "sha256": "1908eabc7645b80dcac756074c75cecda9ca460652ddd887628eef5b2eb0b225"
+      },
+      "opencode_light": {
+        "equal": true,
+        "alpha_ok": true,
+        "palette_ok": true,
+        "sha256": "989ce030967208462ed2a8e476433e73752d0afe2990646a8d0c70a70b020973"
+      },
+      "qwen_light": {
+        "equal": true,
+        "alpha_ok": true,
+        "palette_ok": true,
+        "sha256": "30982712670ba9b7d11c33e0caf73a0546fc6efa2ff621131cddc9ad8db05d55"
+      },
+      "kimi_light": {
+        "equal": true,
+        "alpha_ok": true,
+        "palette_ok": true,
+        "sha256": "26601c8e89caaee56821519f7beb090e0e507800045a159f9a2cf80024849f0b"
+      },
+      "glm_light": {
+        "equal": true,
+        "alpha_ok": true,
+        "palette_ok": true,
+        "sha256": "8d17f6403eaa7e8838e58421b23e62029cdd5eb5fa7a994b6cbbd20e6d300056"
+      },
+      "lmstudio_light": {
+        "equal": true,
+        "alpha_ok": true,
+        "palette_ok": true,
+        "sha256": "68c34fd27a8ca17a260734afa54cc239abf4fec3d2d60abe39c8b2397a481a4c"
+      },
+      "omlx_light": {
+        "equal": true,
+        "alpha_ok": true,
+        "palette_ok": true,
+        "sha256": "8341beb2cc867008c697e30b9e66f1149c1915d6dd4dac9b0e4d9d23d21c10c1"
+      },
+      "gpu_light": {
+        "equal": true,
+        "alpha_ok": true,
+        "palette_ok": true,
+        "sha256": "67435958d3f4e791fcca816aa074842990ac7ae8e31bf3348971b6a31a12b1f4"
+      },
+      "generic_light": {
+        "equal": true,
+        "alpha_ok": true,
+        "palette_ok": true,
+        "sha256": "7f5291c9a8e01cb7a777bab1cc425282e061e2aa4478ac7c3b5f9b97962acb11"
+      },
+      "codex_dark": {
+        "equal": true,
+        "alpha_ok": true,
+        "palette_ok": true,
+        "sha256": "354a59917b219e817e43ef51a4e624631b415cfa0ad8d2cbb7b33df11f558d4d"
+      },
+      "claude_dark": {
+        "equal": true,
+        "alpha_ok": true,
+        "palette_ok": true,
+        "sha256": "37b383e2f37d093863b8e053120e0503d92907c598a32f1acfc59bf2960b46aa"
+      },
+      "deepseek_dark": {
+        "equal": true,
+        "alpha_ok": true,
+        "palette_ok": true,
+        "sha256": "42209130f0a05e1505005a160fc36943d908b9953f0684af8963f02c06797b32"
+      },
+      "opencode_dark": {
+        "equal": true,
+        "alpha_ok": true,
+        "palette_ok": true,
+        "sha256": "b9a0c6eacf89c3f1bf239dbfde5404c581715d95eb494223bc84d5820f8fe3f6"
+      },
+      "qwen_dark": {
+        "equal": true,
+        "alpha_ok": true,
+        "palette_ok": true,
+        "sha256": "a5a33d0f7effc2c1494f2cea72010908adec0e5383a1748ef4fd4f67907b3282"
+      },
+      "kimi_dark": {
+        "equal": true,
+        "alpha_ok": true,
+        "palette_ok": true,
+        "sha256": "d9ed8449ce71561ae44c701f9ae06cdb5a685e4e310bfaf2faa07aa55288a49a"
+      },
+      "glm_dark": {
+        "equal": true,
+        "alpha_ok": true,
+        "palette_ok": true,
+        "sha256": "b3907e2bcd8ff49daf3db84138988d75656f168b2326ef3708da66215746a5aa"
+      },
+      "lmstudio_dark": {
+        "equal": true,
+        "alpha_ok": true,
+        "palette_ok": true,
+        "sha256": "fe207b0d67fab2cba26bebfeb02ec7ebed22d922ca7ca8a6c6cf6808087dabe6"
+      },
+      "omlx_dark": {
+        "equal": true,
+        "alpha_ok": true,
+        "palette_ok": true,
+        "sha256": "789751bf6da90ada24445b8ca4d1be33235efdf8e839ef9f0494bd9c075b25cc"
+      },
+      "gpu_dark": {
+        "equal": true,
+        "alpha_ok": true,
+        "palette_ok": true,
+        "sha256": "f52c050929239426b57b7ff1c68ce62468bdc38c6156efcad3085fdd1d5ba067"
+      },
+      "generic_dark": {
+        "equal": true,
+        "alpha_ok": true,
+        "palette_ok": true,
+        "sha256": "c1069d0185e7346b91524b0c0f669670e37a6391badbb4bbead191aabce9a421"
+      }
+    },
+    "all_equal": true,
+    "alpha_ok": true,
+    "palette_ok": true,
+    "fallback_equal": true
+  },
+  "variants_bytes": {
+    "11x2 (официальная)": 1888,
+    "2x11": 1942,
+    "22x1": 1920,
+    "1x22": 1924,
+    "PNG sprite (optimize)": 3519,
+    "WebP fallback, сумма": 3800
+  },
+  "notes": [
+    "Pixel-equality — exact RGBA (включая RGB прозрачных пикселей).",
+    "Alpha только 0/255; палитра каждого cell = палитре исходного PNG.",
+    "64px в runtime не входят; остаются в assets/icons/tgtmux/."
+  ]
+}

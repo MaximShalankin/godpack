@@ -1,0 +1,34 @@
+# Fixture: валидный пул ключей + ацикличный fallback.
+model_list:
+  - model_name: k3
+    litellm_params:
+      model: openai/k3
+      api_base: https://api.kimi.com/coding
+      api_key: os.environ/KIMI_API_KEY
+    model_info:
+      godpack_capabilities: ["text", "tools"]
+  - model_name: k3
+    litellm_params:
+      model: openai/k3
+      api_base: https://api.kimi.com/coding
+      api_key: os.environ/KIMI_API_KEY_2
+    model_info:
+      godpack_capabilities: ["text", "tools"]
+  - model_name: glm-5.1
+    litellm_params:
+      model: openai/glm-5.1
+      api_base: https://api.z.ai/api/anthropic
+      api_key: os.environ/GLM_API_KEY
+    model_info:
+      godpack_capabilities: ["text", "tools"]
+  - model_name: gemini-4-carbon
+    litellm_params:
+      model: gemini/gemini-4-carbon
+      api_key: os.environ/GEMINI_API_KEY
+    model_info:
+      godpack_capabilities: ["text", "tools", "vision"]
+
+router_settings:
+  num_retries: 1
+  fallbacks:
+    - k3: [glm-5.1]

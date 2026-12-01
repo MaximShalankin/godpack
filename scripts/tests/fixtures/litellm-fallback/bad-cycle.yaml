@@ -1,0 +1,19 @@
+# Fixture: цикл fallback — запрещён.
+model_list:
+  - model_name: a
+    litellm_params:
+      model: openai/a
+      api_key: os.environ/A_KEY
+    model_info:
+      godpack_capabilities: ["text", "tools"]
+  - model_name: b
+    litellm_params:
+      model: openai/b
+      api_key: os.environ/B_KEY
+    model_info:
+      godpack_capabilities: ["text", "tools"]
+
+router_settings:
+  fallbacks:
+    - a: [b]
+    - b: [a]

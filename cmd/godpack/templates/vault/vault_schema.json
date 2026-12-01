@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "naming": "{YYYYMMDD}-{type}-{slug}.md",
+  "id": "имя файла без .md",
+  "types": {
+    "note": {
+      "dir": "10_Notes",
+      "statuses": ["actual", "stale", "archived"],
+      "required": ["id", "type", "status", "title", "created"],
+      "optional": ["tags", "related", "source"]
+    },
+    "result": {
+      "dir": "50_Results",
+      "statuses": ["actual", "stale", "archived"],
+      "required": ["id", "type", "status", "title", "created", "outcome"],
+      "optional": ["experiment_ref", "hypothesis_ref", "tags", "related", "prev", "arc"]
+    },
+    "insight": {
+      "dir": "60_Insights",
+      "statuses": ["actual", "stale", "archived"],
+      "required": ["id", "type", "status", "title", "created", "backed_by"],
+      "optional": ["confidence", "tags", "related", "external_refs"]
+    }
+  },
+  "created_format": "YYYY-MM-DD",
+  "skip_dirs": ["00_System", "90_Archive"],
+  "state": { "path": "STATE.md", "max_lines": 120, "required_fields": ["updated"] }
+}

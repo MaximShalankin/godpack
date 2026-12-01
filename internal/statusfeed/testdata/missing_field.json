@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "writer": {"pid": 4242, "listener_started_at": "2026-10-10T08:30:00+03:00"},
+  "sessions": [
+    {
+      "session_id": "chess_sim",
+      "topic_id": 315337,
+      "state": "working",
+      "state_since": "2026-10-10T13:58:11+03:00",
+      "last_event_at": null,
+      "backend": "kimi",
+      "peak": false,
+      "summary": "",
+      "signals": {"tmux_alive": true, "busy_age_s": 45, "pending": false, "draft": false, "api_error": false}
+    }
+  ]
+}

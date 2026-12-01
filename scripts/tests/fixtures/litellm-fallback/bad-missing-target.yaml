@@ -1,0 +1,10 @@
+# Fixture: цель fallback отсутствует в model_list.
+model_list:
+  - model_name: k3
+    litellm_params:
+      model: openai/k3
+      api_key: os.environ/KIMI_API_KEY
+
+router_settings:
+  fallbacks:
+    - k3: [no-such-model]

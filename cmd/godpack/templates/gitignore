@@ -1,0 +1,15 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+
+# vault-core: индекс — производные данные, пересобираются
+vault/.index/
+vault/.kg/
+
+# локальные исходящие артефакты Telegram
+telegram_out/
+
+# runtime godpack (generated control paths, instance local-state)
+.godpack/
+.tgtmux/

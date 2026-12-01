@@ -1,0 +1,223 @@
+{
+  "generated": "2026-11-13",
+  "native": 32,
+  "export": [
+    32,
+    64
+  ],
+  "scale_64": "2x NEAREST",
+  "background": "transparent",
+  "themes": {
+    "light": {
+      "ui_bg": "#FFFFFF",
+      "flat_palette": {
+        "BRZ_L": "#B97F45",
+        "BRZ_M": "#8B5A2B",
+        "BRZ_D": "#4E3117"
+      },
+      "tile_palette": {
+        "TILE_L": "#6E4A29",
+        "TILE_D": "#3B2715",
+        "PLATE_TOP": "#E7CD9E",
+        "PLATE_MID": "#CBA76C",
+        "PLATE_BOT": "#A9854F",
+        "SCREEN_TOP": "#241A10",
+        "SCREEN_LINE": "#8A6234",
+        "SCREEN_MID": "#5E4022",
+        "SCREEN_LOW": "#3A2714"
+      },
+      "palette_contrast_vs_bg": {
+        "#241A10": 17.07,
+        "#3A2714": 14.19,
+        "#3B2715": 14.12,
+        "#4E3117": 11.83,
+        "#5E4022": 9.41,
+        "#6E4A29": 7.85,
+        "#8A6234": 5.42,
+        "#8B5A2B": 5.84,
+        "#A9854F": 3.41,
+        "#B97F45": 3.4,
+        "#CBA76C": 2.26,
+        "#E7CD9E": 1.54
+      }
+    },
+    "dark": {
+      "ui_bg": "#161B22",
+      "flat_palette": {
+        "BRZ_L": "#E9C08C",
+        "BRZ_M": "#C9955C",
+        "BRZ_D": "#8B5A2B"
+      },
+      "tile_palette": {
+        "TILE_L": "#9A6C3C",
+        "TILE_D": "#6E4A29",
+        "PLATE_TOP": "#F5E3BD",
+        "PLATE_MID": "#DDB77B",
+        "PLATE_BOT": "#C19455",
+        "SCREEN_TOP": "#3A2A18",
+        "SCREEN_LINE": "#A87A44",
+        "SCREEN_MID": "#7A5530",
+        "SCREEN_LOW": "#4E3820"
+      },
+      "palette_contrast_vs_bg": {
+        "#3A2A18": 1.26,
+        "#4E3820": 1.57,
+        "#6E4A29": 2.2,
+        "#7A5530": 2.61,
+        "#8B5A2B": 2.96,
+        "#9A6C3C": 3.78,
+        "#A87A44": 4.56,
+        "#C19455": 6.29,
+        "#C9955C": 6.54,
+        "#DDB77B": 9.17,
+        "#E9C08C": 10.2,
+        "#F5E3BD": 13.68
+      }
+    }
+  },
+  "signs": {
+    "codex": {
+      "components": 1,
+      "holes": 7,
+      "source": "owner reference (knot)",
+      "light": {
+        "32": "codex_light_32.png",
+        "64": "codex_light_64.png"
+      },
+      "dark": {
+        "32": "codex_dark_32.png",
+        "64": "codex_dark_64.png"
+      }
+    },
+    "claude": {
+      "components": 1,
+      "holes": 0,
+      "source": "owner reference (burst)",
+      "light": {
+        "32": "claude_light_32.png",
+        "64": "claude_light_64.png"
+      },
+      "dark": {
+        "32": "claude_dark_32.png",
+        "64": "claude_dark_64.png"
+      }
+    },
+    "deepseek": {
+      "components": 1,
+      "holes": 2,
+      "source": "owner reference (whale)",
+      "light": {
+        "32": "deepseek_light_32.png",
+        "64": "deepseek_light_64.png"
+      },
+      "dark": {
+        "32": "deepseek_dark_32.png",
+        "64": "deepseek_dark_64.png"
+      }
+    },
+    "opencode": {
+      "components": 1,
+      "holes": 0,
+      "source": "owner reference (tile)",
+      "light": {
+        "32": "opencode_light_32.png",
+        "64": "opencode_light_64.png"
+      },
+      "dark": {
+        "32": "opencode_dark_32.png",
+        "64": "opencode_dark_64.png"
+      }
+    },
+    "qwen": {
+      "components": 3,
+      "holes": 0,
+      "source": "tests/icon_refs/qwen.svg",
+      "light": {
+        "32": "qwen_light_32.png",
+        "64": "qwen_light_64.png"
+      },
+      "dark": {
+        "32": "qwen_dark_32.png",
+        "64": "qwen_dark_64.png"
+      }
+    },
+    "kimi": {
+      "components": 2,
+      "holes": 0,
+      "source": "tests/icon_refs/kimi.svg",
+      "light": {
+        "32": "kimi_light_32.png",
+        "64": "kimi_light_64.png"
+      },
+      "dark": {
+        "32": "kimi_dark_32.png",
+        "64": "kimi_dark_64.png"
+      }
+    },
+    "glm": {
+      "components": 1,
+      "holes": 3,
+      "source": "tests/icon_refs/glm.svg",
+      "light": {
+        "32": "glm_light_32.png",
+        "64": "glm_light_64.png"
+      },
+      "dark": {
+        "32": "glm_dark_32.png",
+        "64": "glm_dark_64.png"
+      }
+    },
+    "lmstudio": {
+      "components": 1,
+      "holes": 4,
+      "source": "tests/icon_refs/lmstudio.svg",
+      "light": {
+        "32": "lmstudio_light_32.png",
+        "64": "lmstudio_light_64.png"
+      },
+      "dark": {
+        "32": "lmstudio_dark_32.png",
+        "64": "lmstudio_dark_64.png"
+      }
+    },
+    "omlx": {
+      "components": 1,
+      "holes": 1,
+      "source": "tests/icon_refs/omlx.svg",
+      "light": {
+        "32": "omlx_light_32.png",
+        "64": "omlx_light_64.png"
+      },
+      "dark": {
+        "32": "omlx_dark_32.png",
+        "64": "omlx_dark_64.png"
+      }
+    },
+    "gpu": {
+      "components": 1,
+      "holes": 1,
+      "source": "authored design (this ticket)",
+      "light": {
+        "32": "gpu_light_32.png",
+        "64": "gpu_light_64.png"
+      },
+      "dark": {
+        "32": "gpu_dark_32.png",
+        "64": "gpu_dark_64.png"
+      }
+    },
+    "generic": {
+      "components": 2,
+      "holes": 1,
+      "source": "authored design (this ticket)",
+      "light": {
+        "32": "generic_light_32.png",
+        "64": "generic_light_64.png"
+      },
+      "dark": {
+        "32": "generic_dark_32.png",
+        "64": "generic_dark_64.png"
+      }
+    }
+  }
+}

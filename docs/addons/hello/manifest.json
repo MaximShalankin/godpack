@@ -1,0 +1,18 @@
+{
+  "title": "Hello",
+  "description": "Пример дискового аддона из docs/addons.md (манифест v2: пины)",
+  "version": "2",
+  "panels": [
+    { "slot": "overview", "title": "Hello", "entry": "panel.js" }
+  ],
+  "pins": {
+    "uses": ["in.sessions.snapshot"]
+  },
+  "capabilities": ["panels"],
+  "settings": {
+    "type": "object",
+    "properties": {
+      "greeting": { "type": "string", "description": "Приветствие в панели" }
+    }
+  }
+}

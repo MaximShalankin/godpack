@@ -1,0 +1,4461 @@
+{
+  "overview": {
+    "light": {
+      "candidate": {
+        "ink_pct": 53.91,
+        "soft_iou": 0.9416,
+        "comps": [
+          138,
+          138,
+          138,
+          138
+        ],
+        "holes": [],
+        "stroke": {
+          "thin_frac": 0.283,
+          "ink_px": 552
+        },
+        "margin": 2,
+        "orphans": 0
+      },
+      "baseline": {
+        "ink_pct": 53.91,
+        "soft_iou": 0.9416,
+        "comps": [
+          138,
+          138,
+          138,
+          138
+        ],
+        "holes": [],
+        "stroke": {
+          "thin_frac": 0.283,
+          "ink_px": 552
+        },
+        "margin": 2,
+        "orphans": 0
+      },
+      "grid": 32,
+      "min_hole_area": 4,
+      "candidate_colors": [
+        "4E3117",
+        "8B5A2B",
+        "B97F45"
+      ],
+      "ref": "design:/tests/icon_refs/ui_overview.png",
+      "margin": 2,
+      "silhouette": false,
+      "gates": [
+        {
+          "gate": "G1 файл",
+          "pass": true,
+          "detail": "32×32, RGBA, альфа 0/255"
+        },
+        {
+          "gate": "G2 палитра",
+          "pass": true,
+          "detail": "цветов 3"
+        },
+        {
+          "gate": "G3 поле",
+          "pass": true,
+          "detail": "поле 2 ≥ 2"
+        },
+        {
+          "gate": "G4 силуэт",
+          "pass": true,
+          "detail": "компонент 4 = 4 ([138, 138, 138, 138])"
+        },
+        {
+          "gate": "G5 топология",
+          "pass": true,
+          "detail": "отверстий 0 = 0 ([], порог 4 px)"
+        },
+        {
+          "gate": "G6 сироты",
+          "pass": true,
+          "detail": "сирот 0"
+        },
+        {
+          "gate": "G7 сходство",
+          "pass": true,
+          "detail": "soft IoU 0.942 ≥ baseline 0.942 − 0.12"
+        },
+        {
+          "gate": "G8 штрих",
+          "pass": true,
+          "detail": "тонких 0.283 ≤ baseline 0.283 + 0.02"
+        }
+      ],
+      "gates_all_pass": true,
+      "nearest_64_eq_2x32": true
+    },
+    "dark": {
+      "candidate": {
+        "ink_pct": 53.91,
+        "soft_iou": 0.9416,
+        "comps": [
+          138,
+          138,
+          138,
+          138
+        ],
+        "holes": [],
+        "stroke": {
+          "thin_frac": 0.283,
+          "ink_px": 552
+        },
+        "margin": 2,
+        "orphans": 0
+      },
+      "baseline": {
+        "ink_pct": 53.91,
+        "soft_iou": 0.9416,
+        "comps": [
+          138,
+          138,
+          138,
+          138
+        ],
+        "holes": [],
+        "stroke": {
+          "thin_frac": 0.283,
+          "ink_px": 552
+        },
+        "margin": 2,
+        "orphans": 0
+      },
+      "grid": 32,
+      "min_hole_area": 4,
+      "candidate_colors": [
+        "8B5A2B",
+        "C9955C",
+        "E9C08C"
+      ],
+      "ref": "design:/tests/icon_refs/ui_overview.png",
+      "margin": 2,
+      "silhouette": false,
+      "gates": [
+        {
+          "gate": "G1 файл",
+          "pass": true,
+          "detail": "32×32, RGBA, альфа 0/255"
+        },
+        {
+          "gate": "G2 палитра",
+          "pass": true,
+          "detail": "цветов 3"
+        },
+        {
+          "gate": "G3 поле",
+          "pass": true,
+          "detail": "поле 2 ≥ 2"
+        },
+        {
+          "gate": "G4 силуэт",
+          "pass": true,
+          "detail": "компонент 4 = 4 ([138, 138, 138, 138])"
+        },
+        {
+          "gate": "G5 топология",
+          "pass": true,
+          "detail": "отверстий 0 = 0 ([], порог 4 px)"
+        },
+        {
+          "gate": "G6 сироты",
+          "pass": true,
+          "detail": "сирот 0"
+        },
+        {
+          "gate": "G7 сходство",
+          "pass": true,
+          "detail": "soft IoU 0.942 ≥ baseline 0.942 − 0.12"
+        },
+        {
+          "gate": "G8 штрих",
+          "pass": true,
+          "detail": "тонких 0.283 ≤ baseline 0.283 + 0.02"
+        }
+      ],
+      "gates_all_pass": true,
+      "nearest_64_eq_2x32": true
+    }
+  },
+  "sessions": {
+    "light": {
+      "candidate": {
+        "ink_pct": 48.54,
+        "soft_iou": 0.9431,
+        "comps": [
+          497
+        ],
+        "holes": [
+          54,
+          41
+        ],
+        "stroke": {
+          "thin_frac": 0.338,
+          "ink_px": 497
+        },
+        "margin": 2,
+        "orphans": 0
+      },
+      "baseline": {
+        "ink_pct": 48.54,
+        "soft_iou": 0.9431,
+        "comps": [
+          497
+        ],
+        "holes": [
+          54,
+          41
+        ],
+        "stroke": {
+          "thin_frac": 0.338,
+          "ink_px": 497
+        },
+        "margin": 2,
+        "orphans": 0
+      },
+      "grid": 32,
+      "min_hole_area": 4,
+      "candidate_colors": [
+        "8B5A2B",
+        "B97F45"
+      ],
+      "ref": "design:/tests/icon_refs/ui_sessions.png",
+      "margin": 2,
+      "silhouette": false,
+      "gates": [
+        {
+          "gate": "G1 файл",
+          "pass": true,
+          "detail": "32×32, RGBA, альфа 0/255"
+        },
+        {
+          "gate": "G2 палитра",
+          "pass": true,
+          "detail": "цветов 2"
+        },
+        {
+          "gate": "G3 поле",
+          "pass": true,
+          "detail": "поле 2 ≥ 2"
+        },
+        {
+          "gate": "G4 силуэт",
+          "pass": true,
+          "detail": "компонент 1 = 1 ([497])"
+        },
+        {
+          "gate": "G5 топология",
+          "pass": true,
+          "detail": "отверстий 2 = 2 ([54, 41], порог 4 px)"
+        },
+        {
+          "gate": "G6 сироты",
+          "pass": true,
+          "detail": "сирот 0"
+        },
+        {
+          "gate": "G7 сходство",
+          "pass": true,
+          "detail": "soft IoU 0.943 ≥ baseline 0.943 − 0.12"
+        },
+        {
+          "gate": "G8 штрих",
+          "pass": true,
+          "detail": "тонких 0.338 ≤ baseline 0.338 + 0.02"
+        }
+      ],
+      "gates_all_pass": true,
+      "nearest_64_eq_2x32": true
+    },
+    "dark": {
+      "candidate": {
+        "ink_pct": 48.54,
+        "soft_iou": 0.9431,
+        "comps": [
+          497
+        ],
+        "holes": [
+          54,
+          41
+        ],
+        "stroke": {
+          "thin_frac": 0.338,
+          "ink_px": 497
+        },
+        "margin": 2,
+        "orphans": 0
+      },
+      "baseline": {
+        "ink_pct": 48.54,
+        "soft_iou": 0.9431,
+        "comps": [
+          497
+        ],
+        "holes": [
+          54,
+          41
+        ],
+        "stroke": {
+          "thin_frac": 0.338,
+          "ink_px": 497
+        },
+        "margin": 2,
+        "orphans": 0
+      },
+      "grid": 32,
+      "min_hole_area": 4,
+      "candidate_colors": [
+        "C9955C",
+        "E9C08C"
+      ],
+      "ref": "design:/tests/icon_refs/ui_sessions.png",
+      "margin": 2,
+      "silhouette": false,
+      "gates": [
+        {
+          "gate": "G1 файл",
+          "pass": true,
+          "detail": "32×32, RGBA, альфа 0/255"
+        },
+        {
+          "gate": "G2 палитра",
+          "pass": true,
+          "detail": "цветов 2"
+        },
+        {
+          "gate": "G3 поле",
+          "pass": true,
+          "detail": "поле 2 ≥ 2"
+        },
+        {
+          "gate": "G4 силуэт",
+          "pass": true,
+          "detail": "компонент 1 = 1 ([497])"
+        },
+        {
+          "gate": "G5 топология",
+          "pass": true,
+          "detail": "отверстий 2 = 2 ([54, 41], порог 4 px)"
+        },
+        {
+          "gate": "G6 сироты",
+          "pass": true,
+          "detail": "сирот 0"
+        },
+        {
+          "gate": "G7 сходство",
+          "pass": true,
+          "detail": "soft IoU 0.943 ≥ baseline 0.943 − 0.12"
+        },
+        {
+          "gate": "G8 штрих",
+          "pass": true,
+          "detail": "тонких 0.338 ≤ baseline 0.338 + 0.02"
+        }
+      ],
+      "gates_all_pass": true,
+      "nearest_64_eq_2x32": true
+    }
+  },
+  "pins": {
+    "light": {
+      "candidate": {
+        "ink_pct": 21.29,
+        "soft_iou": 0.9249,
+        "comps": [
+          218
+        ],
+        "holes": [],
+        "stroke": {
+          "thin_frac": 0.275,
+          "ink_px": 218
+        },
+        "margin": 2,
+        "orphans": 0
+      },
+      "baseline": {
+        "ink_pct": 21.29,
+        "soft_iou": 0.9249,
+        "comps": [
+          218
+        ],
+        "holes": [],
+        "stroke": {
+          "thin_frac": 0.275,
+          "ink_px": 218
+        },
+        "margin": 2,
+        "orphans": 0
+      },
+      "grid": 32,
+      "min_hole_area": 4,
+      "candidate_colors": [
+        "8B5A2B",
+        "B97F45"
+      ],
+      "ref": "design:/tests/icon_refs/ui_pins.png",
+      "margin": 2,
+      "silhouette": false,
+      "gates": [
+        {
+          "gate": "G1 файл",
+          "pass": true,
+          "detail": "32×32, RGBA, альфа 0/255"
+        },
+        {
+          "gate": "G2 палитра",
+          "pass": true,
+          "detail": "цветов 2"
+        },
+        {
+          "gate": "G3 поле",
+          "pass": true,
+          "detail": "поле 2 ≥ 2"
+        },
+        {
+          "gate": "G4 силуэт",
+          "pass": true,
+          "detail": "компонент 1 = 1 ([218])"
+        },
+        {
+          "gate": "G5 топология",
+          "pass": true,
+          "detail": "отверстий 0 = 0 ([], порог 4 px)"
+        },
+        {
+          "gate": "G6 сироты",
+          "pass": true,
+          "detail": "сирот 0"
+        },
+        {
+          "gate": "G7 сходство",
+          "pass": true,
+          "detail": "soft IoU 0.925 ≥ baseline 0.925 − 0.12"
+        },
+        {
+          "gate": "G8 штрих",
+          "pass": true,
+          "detail": "тонких 0.275 ≤ baseline 0.275 + 0.02"
+        }
+      ],
+      "gates_all_pass": true,
+      "nearest_64_eq_2x32": true
+    },
+    "dark": {
+      "candidate": {
+        "ink_pct": 21.29,
+        "soft_iou": 0.9249,
+        "comps": [
+          218
+        ],
+        "holes": [],
+        "stroke": {
+          "thin_frac": 0.275,
+          "ink_px": 218
+        },
+        "margin": 2,
+        "orphans": 0
+      },
+      "baseline": {
+        "ink_pct": 21.29,
+        "soft_iou": 0.9249,
+        "comps": [
+          218
+        ],
+        "holes": [],
+        "stroke": {
+          "thin_frac": 0.275,
+          "ink_px": 218
+        },
+        "margin": 2,
+        "orphans": 0
+      },
+      "grid": 32,
+      "min_hole_area": 4,
+      "candidate_colors": [
+        "C9955C",
+        "E9C08C"
+      ],
+      "ref": "design:/tests/icon_refs/ui_pins.png",
+      "margin": 2,
+      "silhouette": false,
+      "gates": [
+        {
+          "gate": "G1 файл",
+          "pass": true,
+          "detail": "32×32, RGBA, альфа 0/255"
+        },
+        {
+          "gate": "G2 палитра",
+          "pass": true,
+          "detail": "цветов 2"
+        },
+        {
+          "gate": "G3 поле",
+          "pass": true,
+          "detail": "поле 2 ≥ 2"
+        },
+        {
+          "gate": "G4 силуэт",
+          "pass": true,
+          "detail": "компонент 1 = 1 ([218])"
+        },
+        {
+          "gate": "G5 топология",
+          "pass": true,
+          "detail": "отверстий 0 = 0 ([], порог 4 px)"
+        },
+        {
+          "gate": "G6 сироты",
+          "pass": true,
+          "detail": "сирот 0"
+        },
+        {
+          "gate": "G7 сходство",
+          "pass": true,
+          "detail": "soft IoU 0.925 ≥ baseline 0.925 − 0.12"
+        },
+        {
+          "gate": "G8 штрих",
+          "pass": true,
+          "detail": "тонких 0.275 ≤ baseline 0.275 + 0.02"
+        }
+      ],
+      "gates_all_pass": true,
+      "nearest_64_eq_2x32": true
+    }
+  },
+  "city": {
+    "light": {
+      "candidate": {
+        "ink_pct": 36.33,
+        "soft_iou": 0.9044,
+        "comps": [
+          182,
+          99,
+          91
+        ],
+        "holes": [
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "stroke": {
+          "thin_frac": 0.465,
+          "ink_px": 372
+        },
+        "margin": 2,
+        "orphans": 0
+      },
+      "baseline": {
+        "ink_pct": 36.33,
+        "soft_iou": 0.9044,
+        "comps": [
+          182,
+          99,
+          91
+        ],
+        "holes": [
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "stroke": {
+          "thin_frac": 0.465,
+          "ink_px": 372
+        },
+        "margin": 2,
+        "orphans": 0
+      },
+      "grid": 32,
+      "min_hole_area": 4,
+      "candidate_colors": [
+        "4E3117",
+        "8B5A2B",
+        "B97F45"
+      ],
+      "ref": "design:/tests/icon_refs/ui_city.png",
+      "margin": 2,
+      "silhouette": false,
+      "gates": [
+        {
+          "gate": "G1 файл",
+          "pass": true,
+          "detail": "32×32, RGBA, альфа 0/255"
+        },
+        {
+          "gate": "G2 палитра",
+          "pass": true,
+          "detail": "цветов 3"
+        },
+        {
+          "gate": "G3 поле",
+          "pass": true,
+          "detail": "поле 2 ≥ 2"
+        },
+        {
+          "gate": "G4 силуэт",
+          "pass": true,
+          "detail": "компонент 3 = 3 ([182, 99, 91])"
+        },
+        {
+          "gate": "G5 топология",
+          "pass": true,
+          "detail": "отверстий 5 = 5 ([4, 4, 4, 4, 4], порог 4 px)"
+        },
+        {
+          "gate": "G6 сироты",
+          "pass": true,
+          "detail": "сирот 0"
+        },
+        {
+          "gate": "G7 сходство",
+          "pass": true,
+          "detail": "soft IoU 0.904 ≥ baseline 0.904 − 0.12"
+        },
+        {
+          "gate": "G8 штрих",
+          "pass": true,
+          "detail": "тонких 0.465 ≤ baseline 0.465 + 0.02"
+        }
+      ],
+      "gates_all_pass": true,
+      "nearest_64_eq_2x32": true
+    },
+    "dark": {
+      "candidate": {
+        "ink_pct": 36.33,
+        "soft_iou": 0.9044,
+        "comps": [
+          182,
+          99,
+          91
+        ],
+        "holes": [
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "stroke": {
+          "thin_frac": 0.465,
+          "ink_px": 372
+        },
+        "margin": 2,
+        "orphans": 0
+      },
+      "baseline": {
+        "ink_pct": 36.33,
+        "soft_iou": 0.9044,
+        "comps": [
+          182,
+          99,
+          91
+        ],
+        "holes": [
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "stroke": {
+          "thin_frac": 0.465,
+          "ink_px": 372
+        },
+        "margin": 2,
+        "orphans": 0
+      },
+      "grid": 32,
+      "min_hole_area": 4,
+      "candidate_colors": [
+        "8B5A2B",
+        "C9955C",
+        "E9C08C"
+      ],
+      "ref": "design:/tests/icon_refs/ui_city.png",
+      "margin": 2,
+      "silhouette": false,
+      "gates": [
+        {
+          "gate": "G1 файл",
+          "pass": true,
+          "detail": "32×32, RGBA, альфа 0/255"
+        },
+        {
+          "gate": "G2 палитра",
+          "pass": true,
+          "detail": "цветов 3"
+        },
+        {
+          "gate": "G3 поле",
+          "pass": true,
+          "detail": "поле 2 ≥ 2"
+        },
+        {
+          "gate": "G4 силуэт",
+          "pass": true,
+          "detail": "компонент 3 = 3 ([182, 99, 91])"
+        },
+        {
+          "gate": "G5 топология",
+          "pass": true,
+          "detail": "отверстий 5 = 5 ([4, 4, 4, 4, 4], порог 4 px)"
+        },
+        {
+          "gate": "G6 сироты",
+          "pass": true,
+          "detail": "сирот 0"
+        },
+        {
+          "gate": "G7 сходство",
+          "pass": true,
+          "detail": "soft IoU 0.904 ≥ baseline 0.904 − 0.12"
+        },
+        {
+          "gate": "G8 штрих",
+          "pass": true,
+          "detail": "тонких 0.465 ≤ baseline 0.465 + 0.02"
+        }
+      ],
+      "gates_all_pass": true,
+      "nearest_64_eq_2x32": true
+    }
+  },
+  "instances": {
+    "light": {
+      "candidate": {
+        "ink_pct": 30.27,
+        "soft_iou": 0.9458,
+        "comps": [
+          155,
+          155
+        ],
+        "holes": [],
+        "stroke": {
+          "thin_frac": 0.258,
+          "ink_px": 310
+        },
+        "margin": 2,
+        "orphans": 0
+      },
+      "baseline": {
+        "ink_pct": 30.27,
+        "soft_iou": 0.9458,
+        "comps": [
+          155,
+          155
+        ],
+        "holes": [],
+        "stroke": {
+          "thin_frac": 0.258,
+          "ink_px": 310
+        },
+        "margin": 2,
+        "orphans": 0
+      },
+      "grid": 32,
+      "min_hole_area": 4,
+      "candidate_colors": [
+        "4E3117",
+        "8B5A2B",
+        "B97F45"
+      ],
+      "ref": "design:/tests/icon_refs/ui_instances.png",
+      "margin": 2,
+      "silhouette": false,
+      "gates": [
+        {
+          "gate": "G1 файл",
+          "pass": true,
+          "detail": "32×32, RGBA, альфа 0/255"
+        },
+        {
+          "gate": "G2 палитра",
+          "pass": true,
+          "detail": "цветов 3"
+        },
+        {
+          "gate": "G3 поле",
+          "pass": true,
+          "detail": "поле 2 ≥ 2"
+        },
+        {
+          "gate": "G4 силуэт",
+          "pass": true,
+          "detail": "компонент 2 = 2 ([155, 155])"
+        },
+        {
+          "gate": "G5 топология",
+          "pass": true,
+          "detail": "отверстий 0 = 0 ([], порог 4 px)"
+        },
+        {
+          "gate": "G6 сироты",
+          "pass": true,
+          "detail": "сирот 0"
+        },
+        {
+          "gate": "G7 сходство",
+          "pass": true,
+          "detail": "soft IoU 0.946 ≥ baseline 0.946 − 0.12"
+        },
+        {
+          "gate": "G8 штрих",
+          "pass": true,
+          "detail": "тонких 0.258 ≤ baseline 0.258 + 0.02"
+        }
+      ],
+      "gates_all_pass": true,
+      "nearest_64_eq_2x32": true
+    },
+    "dark": {
+      "candidate": {
+        "ink_pct": 30.27,
+        "soft_iou": 0.9458,
+        "comps": [
+          155,
+          155
+        ],
+        "holes": [],
+        "stroke": {
+          "thin_frac": 0.258,
+          "ink_px": 310
+        },
+        "margin": 2,
+        "orphans": 0
+      },
+      "baseline": {
+        "ink_pct": 30.27,
+        "soft_iou": 0.9458,
+        "comps": [
+          155,
+          155
+        ],
+        "holes": [],
+        "stroke": {
+          "thin_frac": 0.258,
+          "ink_px": 310
+        },
+        "margin": 2,
+        "orphans": 0
+      },
+      "grid": 32,
+      "min_hole_area": 4,
+      "candidate_colors": [
+        "8B5A2B",
+        "C9955C",
+        "E9C08C"
+      ],
+      "ref": "design:/tests/icon_refs/ui_instances.png",
+      "margin": 2,
+      "silhouette": false,
+      "gates": [
+        {
+          "gate": "G1 файл",
+          "pass": true,
+          "detail": "32×32, RGBA, альфа 0/255"
+        },
+        {
+          "gate": "G2 палитра",
+          "pass": true,
+          "detail": "цветов 3"
+        },
+        {
+          "gate": "G3 поле",
+          "pass": true,
+          "detail": "поле 2 ≥ 2"
+        },
+        {
+          "gate": "G4 силуэт",
+          "pass": true,
+          "detail": "компонент 2 = 2 ([155, 155])"
+        },
+        {
+          "gate": "G5 топология",
+          "pass": true,
+          "detail": "отверстий 0 = 0 ([], порог 4 px)"
+        },
+        {
+          "gate": "G6 сироты",
+          "pass": true,
+          "detail": "сирот 0"
+        },
+        {
+          "gate": "G7 сходство",
+          "pass": true,
+          "detail": "soft IoU 0.946 ≥ baseline 0.946 − 0.12"
+        },
+        {
+          "gate": "G8 штрих",
+          "pass": true,
+          "detail": "тонких 0.258 ≤ baseline 0.258 + 0.02"
+        }
+      ],
+      "gates_all_pass": true,
+      "nearest_64_eq_2x32": true
+    }
+  },
+  "tickets": {
+    "light": {
+      "candidate": {
+        "ink_pct": 46.78,
+        "soft_iou": 0.9524,
+        "comps": [
+          479
+        ],
+        "holes": [
+          39,
+          39
+        ],
+        "stroke": {
+          "thin_frac": 0.309,
+          "ink_px": 479
+        },
+        "margin": 2,
+        "orphans": 0
+      },
+      "baseline": {
+        "ink_pct": 46.78,
+        "soft_iou": 0.9524,
+        "comps": [
+          479
+        ],
+        "holes": [
+          39,
+          39
+        ],
+        "stroke": {
+          "thin_frac": 0.309,
+          "ink_px": 479
+        },
+        "margin": 2,
+        "orphans": 0
+      },
+      "grid": 32,
+      "min_hole_area": 4,
+      "candidate_colors": [
+        "4E3117",
+        "8B5A2B",
+        "B97F45"
+      ],
+      "ref": "design:/tests/icon_refs/ui_tickets.png",
+      "margin": 2,
+      "silhouette": false,
+      "gates": [
+        {
+          "gate": "G1 файл",
+          "pass": true,
+          "detail": "32×32, RGBA, альфа 0/255"
+        },
+        {
+          "gate": "G2 палитра",
+          "pass": true,
+          "detail": "цветов 3"
+        },
+        {
+          "gate": "G3 поле",
+          "pass": true,
+          "detail": "поле 2 ≥ 2"
+        },
+        {
+          "gate": "G4 силуэт",
+          "pass": true,
+          "detail": "компонент 1 = 1 ([479])"
+        },
+        {
+          "gate": "G5 топология",
+          "pass": true,
+          "detail": "отверстий 2 = 2 ([39, 39], порог 4 px)"
+        },
+        {
+          "gate": "G6 сироты",
+          "pass": true,
+          "detail": "сирот 0"
+        },
+        {
+          "gate": "G7 сходство",
+          "pass": true,
+          "detail": "soft IoU 0.952 ≥ baseline 0.952 − 0.12"
+        },
+        {
+          "gate": "G8 штрих",
+          "pass": true,
+          "detail": "тонких 0.309 ≤ baseline 0.309 + 0.02"
+        }
+      ],
+      "gates_all_pass": true,
+      "nearest_64_eq_2x32": true
+    },
+    "dark": {
+      "candidate": {
+        "ink_pct": 46.78,
+        "soft_iou": 0.9524,
+        "comps": [
+          479
+        ],
+        "holes": [
+          39,
+          39
+        ],
+        "stroke": {
+          "thin_frac": 0.309,
+          "ink_px": 479
+        },
+        "margin": 2,
+        "orphans": 0
+      },
+      "baseline": {
+        "ink_pct": 46.78,
+        "soft_iou": 0.9524,
+        "comps": [
+          479
+        ],
+        "holes": [
+          39,
+          39
+        ],
+        "stroke": {
+          "thin_frac": 0.309,
+          "ink_px": 479
+        },
+        "margin": 2,
+        "orphans": 0
+      },
+      "grid": 32,
+      "min_hole_area": 4,
+      "candidate_colors": [
+        "8B5A2B",
+        "C9955C",
+        "E9C08C"
+      ],
+      "ref": "design:/tests/icon_refs/ui_tickets.png",
+      "margin": 2,
+      "silhouette": false,
+      "gates": [
+        {
+          "gate": "G1 файл",
+          "pass": true,
+          "detail": "32×32, RGBA, альфа 0/255"
+        },
+        {
+          "gate": "G2 палитра",
+          "pass": true,
+          "detail": "цветов 3"
+        },
+        {
+          "gate": "G3 поле",
+          "pass": true,
+          "detail": "поле 2 ≥ 2"
+        },
+        {
+          "gate": "G4 силуэт",
+          "pass": true,
+          "detail": "компонент 1 = 1 ([479])"
+        },
+        {
+          "gate": "G5 топология",
+          "pass": true,
+          "detail": "отверстий 2 = 2 ([39, 39], порог 4 px)"
+        },
+        {
+          "gate": "G6 сироты",
+          "pass": true,
+          "detail": "сирот 0"
+        },
+        {
+          "gate": "G7 сходство",
+          "pass": true,
+          "detail": "soft IoU 0.952 ≥ baseline 0.952 − 0.12"
+        },
+        {
+          "gate": "G8 штрих",
+          "pass": true,
+          "detail": "тонких 0.309 ≤ baseline 0.309 + 0.02"
+        }
+      ],
+      "gates_all_pass": true,
+      "nearest_64_eq_2x32": true
+    }
+  },
+  "settings": {
+    "light": {
+      "candidate": {
+        "ink_pct": 26.17,
+        "soft_iou": 0.8518,
+        "comps": [
+          268
+        ],
+        "holes": [
+          172
+        ],
+        "stroke": {
+          "thin_frac": 0.507,
+          "ink_px": 268
+        },
+        "margin": 2,
+        "orphans": 0
+      },
+      "baseline": {
+        "ink_pct": 26.17,
+        "soft_iou": 0.8518,
+        "comps": [
+          268
+        ],
+        "holes": [
+          172
+        ],
+        "stroke": {
+          "thin_frac": 0.507,
+          "ink_px": 268
+        },
+        "margin": 2,
+        "orphans": 0
+      },
+      "grid": 32,
+      "min_hole_area": 4,
+      "candidate_colors": [
+        "4E3117",
+        "8B5A2B",
+        "B97F45"
+      ],
+      "ref": "design:/tests/icon_refs/ui_settings.png",
+      "margin": 2,
+      "silhouette": false,
+      "gates": [
+        {
+          "gate": "G1 файл",
+          "pass": true,
+          "detail": "32×32, RGBA, альфа 0/255"
+        },
+        {
+          "gate": "G2 палитра",
+          "pass": true,
+          "detail": "цветов 3"
+        },
+        {
+          "gate": "G3 поле",
+          "pass": true,
+          "detail": "поле 2 ≥ 2"
+        },
+        {
+          "gate": "G4 силуэт",
+          "pass": true,
+          "detail": "компонент 1 = 1 ([268])"
+        },
+        {
+          "gate": "G5 топология",
+          "pass": true,
+          "detail": "отверстий 1 = 1 ([172], порог 4 px)"
+        },
+        {
+          "gate": "G6 сироты",
+          "pass": true,
+          "detail": "сирот 0"
+        },
+        {
+          "gate": "G7 сходство",
+          "pass": true,
+          "detail": "soft IoU 0.852 ≥ baseline 0.852 − 0.12"
+        },
+        {
+          "gate": "G8 штрих",
+          "pass": true,
+          "detail": "тонких 0.507 ≤ baseline 0.507 + 0.02"
+        }
+      ],
+      "gates_all_pass": true,
+      "nearest_64_eq_2x32": true
+    },
+    "dark": {
+      "candidate": {
+        "ink_pct": 26.17,
+        "soft_iou": 0.8518,
+        "comps": [
+          268
+        ],
+        "holes": [
+          172
+        ],
+        "stroke": {
+          "thin_frac": 0.507,
+          "ink_px": 268
+        },
+        "margin": 2,
+        "orphans": 0
+      },
+      "baseline": {
+        "ink_pct": 26.17,
+        "soft_iou": 0.8518,
+        "comps": [
+          268
+        ],
+        "holes": [
+          172
+        ],
+        "stroke": {
+          "thin_frac": 0.507,
+          "ink_px": 268
+        },
+        "margin": 2,
+        "orphans": 0
+      },
+      "grid": 32,
+      "min_hole_area": 4,
+      "candidate_colors": [
+        "8B5A2B",
+        "C9955C",
+        "E9C08C"
+      ],
+      "ref": "design:/tests/icon_refs/ui_settings.png",
+      "margin": 2,
+      "silhouette": false,
+      "gates": [
+        {
+          "gate": "G1 файл",
+          "pass": true,
+          "detail": "32×32, RGBA, альфа 0/255"
+        },
+        {
+          "gate": "G2 палитра",
+          "pass": true,
+          "detail": "цветов 3"
+        },
+        {
+          "gate": "G3 поле",
+          "pass": true,
+          "detail": "поле 2 ≥ 2"
+        },
+        {
+          "gate": "G4 силуэт",
+          "pass": true,
+          "detail": "компонент 1 = 1 ([268])"
+        },
+        {
+          "gate": "G5 топология",
+          "pass": true,
+          "detail": "отверстий 1 = 1 ([172], порог 4 px)"
+        },
+        {
+          "gate": "G6 сироты",
+          "pass": true,
+          "detail": "сирот 0"
+        },
+        {
+          "gate": "G7 сходство",
+          "pass": true,
+          "detail": "soft IoU 0.852 ≥ baseline 0.852 − 0.12"
+        },
+        {
+          "gate": "G8 штрих",
+          "pass": true,
+          "detail": "тонких 0.507 ≤ baseline 0.507 + 0.02"
+        }
+      ],
+      "gates_all_pass": true,
+      "nearest_64_eq_2x32": true
+    }
+  },
+  "theme": {
+    "light": {
+      "candidate": {
+        "ink_pct": 43.75,
+        "soft_iou": 0.9231,
+        "comps": [
+          280,
+          168
+        ],
+        "holes": [],
+        "stroke": {
+          "thin_frac": 0.29,
+          "ink_px": 448
+        },
+        "margin": 2,
+        "orphans": 0
+      },
+      "baseline": {
+        "ink_pct": 43.75,
+        "soft_iou": 0.9231,
+        "comps": [
+          280,
+          168
+        ],
+        "holes": [],
+        "stroke": {
+          "thin_frac": 0.29,
+          "ink_px": 448
+        },
+        "margin": 2,
+        "orphans": 0
+      },
+      "grid": 32,
+      "min_hole_area": 4,
+      "candidate_colors": [
+        "4E3117",
+        "8B5A2B",
+        "B97F45"
+      ],
+      "ref": "design:/tests/icon_refs/ui_theme.png",
+      "margin": 2,
+      "silhouette": false,
+      "gates": [
+        {
+          "gate": "G1 файл",
+          "pass": true,
+          "detail": "32×32, RGBA, альфа 0/255"
+        },
+        {
+          "gate": "G2 палитра",
+          "pass": true,
+          "detail": "цветов 3"
+        },
+        {
+          "gate": "G3 поле",
+          "pass": true,
+          "detail": "поле 2 ≥ 2"
+        },
+        {
+          "gate": "G4 силуэт",
+          "pass": true,
+          "detail": "компонент 2 = 2 ([280, 168])"
+        },
+        {
+          "gate": "G5 топология",
+          "pass": true,
+          "detail": "отверстий 0 = 0 ([], порог 4 px)"
+        },
+        {
+          "gate": "G6 сироты",
+          "pass": true,
+          "detail": "сирот 0"
+        },
+        {
+          "gate": "G7 сходство",
+          "pass": true,
+          "detail": "soft IoU 0.923 ≥ baseline 0.923 − 0.12"
+        },
+        {
+          "gate": "G8 штрих",
+          "pass": true,
+          "detail": "тонких 0.290 ≤ baseline 0.290 + 0.02"
+        }
+      ],
+      "gates_all_pass": true,
+      "nearest_64_eq_2x32": true
+    },
+    "dark": {
+      "candidate": {
+        "ink_pct": 43.75,
+        "soft_iou": 0.9231,
+        "comps": [
+          280,
+          168
+        ],
+        "holes": [],
+        "stroke": {
+          "thin_frac": 0.29,
+          "ink_px": 448
+        },
+        "margin": 2,
+        "orphans": 0
+      },
+      "baseline": {
+        "ink_pct": 43.75,
+        "soft_iou": 0.9231,
+        "comps": [
+          280,
+          168
+        ],
+        "holes": [],
+        "stroke": {
+          "thin_frac": 0.29,
+          "ink_px": 448
+        },
+        "margin": 2,
+        "orphans": 0
+      },
+      "grid": 32,
+      "min_hole_area": 4,
+      "candidate_colors": [
+        "8B5A2B",
+        "C9955C",
+        "E9C08C"
+      ],
+      "ref": "design:/tests/icon_refs/ui_theme.png",
+      "margin": 2,
+      "silhouette": false,
+      "gates": [
+        {
+          "gate": "G1 файл",
+          "pass": true,
+          "detail": "32×32, RGBA, альфа 0/255"
+        },
+        {
+          "gate": "G2 палитра",
+          "pass": true,
+          "detail": "цветов 3"
+        },
+        {
+          "gate": "G3 поле",
+          "pass": true,
+          "detail": "поле 2 ≥ 2"
+        },
+        {
+          "gate": "G4 силуэт",
+          "pass": true,
+          "detail": "компонент 2 = 2 ([280, 168])"
+        },
+        {
+          "gate": "G5 топология",
+          "pass": true,
+          "detail": "отверстий 0 = 0 ([], порог 4 px)"
+        },
+        {
+          "gate": "G6 сироты",
+          "pass": true,
+          "detail": "сирот 0"
+        },
+        {
+          "gate": "G7 сходство",
+          "pass": true,
+          "detail": "soft IoU 0.923 ≥ baseline 0.923 − 0.12"
+        },
+        {
+          "gate": "G8 штрих",
+          "pass": true,
+          "detail": "тонких 0.290 ≤ baseline 0.290 + 0.02"
+        }
+      ],
+      "gates_all_pass": true,
+      "nearest_64_eq_2x32": true
+    }
+  },
+  "schedule": {
+    "light": {
+      "candidate": {
+        "ink_pct": 52.73,
+        "soft_iou": 0.9192,
+        "comps": [
+          540
+        ],
+        "holes": [
+          66,
+          10,
+          10,
+          10,
+          8,
+          8,
+          8
+        ],
+        "stroke": {
+          "thin_frac": 0.407,
+          "ink_px": 540
+        },
+        "margin": 2,
+        "orphans": 0
+      },
+      "baseline": {
+        "ink_pct": 52.73,
+        "soft_iou": 0.9192,
+        "comps": [
+          540
+        ],
+        "holes": [
+          66,
+          10,
+          10,
+          10,
+          8,
+          8,
+          8
+        ],
+        "stroke": {
+          "thin_frac": 0.407,
+          "ink_px": 540
+        },
+        "margin": 2,
+        "orphans": 0
+      },
+      "grid": 32,
+      "min_hole_area": 4,
+      "candidate_colors": [
+        "4E3117",
+        "8B5A2B",
+        "B97F45"
+      ],
+      "ref": "design:/tests/icon_refs/ui_schedule.png",
+      "margin": 2,
+      "silhouette": false,
+      "gates": [
+        {
+          "gate": "G1 файл",
+          "pass": true,
+          "detail": "32×32, RGBA, альфа 0/255"
+        },
+        {
+          "gate": "G2 палитра",
+          "pass": true,
+          "detail": "цветов 3"
+        },
+        {
+          "gate": "G3 поле",
+          "pass": true,
+          "detail": "поле 2 ≥ 2"
+        },
+        {
+          "gate": "G4 силуэт",
+          "pass": true,
+          "detail": "компонент 1 = 1 ([540])"
+        },
+        {
+          "gate": "G5 топология",
+          "pass": true,
+          "detail": "отверстий 7 = 7 ([66, 10, 10, 10, 8, 8, 8], порог 4 px)"
+        },
+        {
+          "gate": "G6 сироты",
+          "pass": true,
+          "detail": "сирот 0"
+        },
+        {
+          "gate": "G7 сходство",
+          "pass": true,
+          "detail": "soft IoU 0.919 ≥ baseline 0.919 − 0.12"
+        },
+        {
+          "gate": "G8 штрих",
+          "pass": true,
+          "detail": "тонких 0.407 ≤ baseline 0.407 + 0.02"
+        }
+      ],
+      "gates_all_pass": true,
+      "nearest_64_eq_2x32": true
+    },
+    "dark": {
+      "candidate": {
+        "ink_pct": 52.73,
+        "soft_iou": 0.9192,
+        "comps": [
+          540
+        ],
+        "holes": [
+          66,
+          10,
+          10,
+          10,
+          8,
+          8,
+          8
+        ],
+        "stroke": {
+          "thin_frac": 0.407,
+          "ink_px": 540
+        },
+        "margin": 2,
+        "orphans": 0
+      },
+      "baseline": {
+        "ink_pct": 52.73,
+        "soft_iou": 0.9192,
+        "comps": [
+          540
+        ],
+        "holes": [
+          66,
+          10,
+          10,
+          10,
+          8,
+          8,
+          8
+        ],
+        "stroke": {
+          "thin_frac": 0.407,
+          "ink_px": 540
+        },
+        "margin": 2,
+        "orphans": 0
+      },
+      "grid": 32,
+      "min_hole_area": 4,
+      "candidate_colors": [
+        "8B5A2B",
+        "C9955C",
+        "E9C08C"
+      ],
+      "ref": "design:/tests/icon_refs/ui_schedule.png",
+      "margin": 2,
+      "silhouette": false,
+      "gates": [
+        {
+          "gate": "G1 файл",
+          "pass": true,
+          "detail": "32×32, RGBA, альфа 0/255"
+        },
+        {
+          "gate": "G2 палитра",
+          "pass": true,
+          "detail": "цветов 3"
+        },
+        {
+          "gate": "G3 поле",
+          "pass": true,
+          "detail": "поле 2 ≥ 2"
+        },
+        {
+          "gate": "G4 силуэт",
+          "pass": true,
+          "detail": "компонент 1 = 1 ([540])"
+        },
+        {
+          "gate": "G5 топология",
+          "pass": true,
+          "detail": "отверстий 7 = 7 ([66, 10, 10, 10, 8, 8, 8], порог 4 px)"
+        },
+        {
+          "gate": "G6 сироты",
+          "pass": true,
+          "detail": "сирот 0"
+        },
+        {
+          "gate": "G7 сходство",
+          "pass": true,
+          "detail": "soft IoU 0.919 ≥ baseline 0.919 − 0.12"
+        },
+        {
+          "gate": "G8 штрих",
+          "pass": true,
+          "detail": "тонких 0.407 ≤ baseline 0.407 + 0.02"
+        }
+      ],
+      "gates_all_pass": true,
+      "nearest_64_eq_2x32": true
+    }
+  },
+  "inspector": {
+    "light": {
+      "candidate": {
+        "ink_pct": 41.89,
+        "soft_iou": 0.8981,
+        "comps": [
+          429
+        ],
+        "holes": [
+          180,
+          23
+        ],
+        "stroke": {
+          "thin_frac": 0.443,
+          "ink_px": 429
+        },
+        "margin": 2,
+        "orphans": 0
+      },
+      "baseline": {
+        "ink_pct": 41.89,
+        "soft_iou": 0.8981,
+        "comps": [
+          429
+        ],
+        "holes": [
+          180,
+          23
+        ],
+        "stroke": {
+          "thin_frac": 0.443,
+          "ink_px": 429
+        },
+        "margin": 2,
+        "orphans": 0
+      },
+      "grid": 32,
+      "min_hole_area": 4,
+      "candidate_colors": [
+        "4E3117",
+        "8B5A2B",
+        "B97F45"
+      ],
+      "ref": "design:/tests/icon_refs/ui_inspector.png",
+      "margin": 2,
+      "silhouette": false,
+      "gates": [
+        {
+          "gate": "G1 файл",
+          "pass": true,
+          "detail": "32×32, RGBA, альфа 0/255"
+        },
+        {
+          "gate": "G2 палитра",
+          "pass": true,
+          "detail": "цветов 3"
+        },
+        {
+          "gate": "G3 поле",
+          "pass": true,
+          "detail": "поле 2 ≥ 2"
+        },
+        {
+          "gate": "G4 силуэт",
+          "pass": true,
+          "detail": "компонент 1 = 1 ([429])"
+        },
+        {
+          "gate": "G5 топология",
+          "pass": true,
+          "detail": "отверстий 2 = 2 ([180, 23], порог 4 px)"
+        },
+        {
+          "gate": "G6 сироты",
+          "pass": true,
+          "detail": "сирот 0"
+        },
+        {
+          "gate": "G7 сходство",
+          "pass": true,
+          "detail": "soft IoU 0.898 ≥ baseline 0.898 − 0.12"
+        },
+        {
+          "gate": "G8 штрих",
+          "pass": true,
+          "detail": "тонких 0.443 ≤ baseline 0.443 + 0.02"
+        }
+      ],
+      "gates_all_pass": true,
+      "nearest_64_eq_2x32": true
+    },
+    "dark": {
+      "candidate": {
+        "ink_pct": 41.89,
+        "soft_iou": 0.8981,
+        "comps": [
+          429
+        ],
+        "holes": [
+          180,
+          23
+        ],
+        "stroke": {
+          "thin_frac": 0.443,
+          "ink_px": 429
+        },
+        "margin": 2,
+        "orphans": 0
+      },
+      "baseline": {
+        "ink_pct": 41.89,
+        "soft_iou": 0.8981,
+        "comps": [
+          429
+        ],
+        "holes": [
+          180,
+          23
+        ],
+        "stroke": {
+          "thin_frac": 0.443,
+          "ink_px": 429
+        },
+        "margin": 2,
+        "orphans": 0
+      },
+      "grid": 32,
+      "min_hole_area": 4,
+      "candidate_colors": [
+        "8B5A2B",
+        "C9955C",
+        "E9C08C"
+      ],
+      "ref": "design:/tests/icon_refs/ui_inspector.png",
+      "margin": 2,
+      "silhouette": false,
+      "gates": [
+        {
+          "gate": "G1 файл",
+          "pass": true,
+          "detail": "32×32, RGBA, альфа 0/255"
+        },
+        {
+          "gate": "G2 палитра",
+          "pass": true,
+          "detail": "цветов 3"
+        },
+        {
+          "gate": "G3 поле",
+          "pass": true,
+          "detail": "поле 2 ≥ 2"
+        },
+        {
+          "gate": "G4 силуэт",
+          "pass": true,
+          "detail": "компонент 1 = 1 ([429])"
+        },
+        {
+          "gate": "G5 топология",
+          "pass": true,
+          "detail": "отверстий 2 = 2 ([180, 23], порог 4 px)"
+        },
+        {
+          "gate": "G6 сироты",
+          "pass": true,
+          "detail": "сирот 0"
+        },
+        {
+          "gate": "G7 сходство",
+          "pass": true,
+          "detail": "soft IoU 0.898 ≥ baseline 0.898 − 0.12"
+        },
+        {
+          "gate": "G8 штрих",
+          "pass": true,
+          "detail": "тонких 0.443 ≤ baseline 0.443 + 0.02"
+        }
+      ],
+      "gates_all_pass": true,
+      "nearest_64_eq_2x32": true
+    }
+  },
+  "stop": {
+    "light": {
+      "candidate": {
+        "ink_pct": 74.22,
+        "soft_iou": 0.9904,
+        "comps": [
+          760
+        ],
+        "holes": [],
+        "stroke": {
+          "thin_frac": 0.126,
+          "ink_px": 760
+        },
+        "margin": 2,
+        "orphans": 0
+      },
+      "baseline": {
+        "ink_pct": 74.22,
+        "soft_iou": 0.9904,
+        "comps": [
+          760
+        ],
+        "holes": [],
+        "stroke": {
+          "thin_frac": 0.126,
+          "ink_px": 760
+        },
+        "margin": 2,
+        "orphans": 0
+      },
+      "grid": 32,
+      "min_hole_area": 4,
+      "candidate_colors": [
+        "4E3117",
+        "8B5A2B",
+        "B97F45"
+      ],
+      "ref": "design:/tests/icon_refs/ui_stop.png",
+      "margin": 2,
+      "silhouette": false,
+      "gates": [
+        {
+          "gate": "G1 файл",
+          "pass": true,
+          "detail": "32×32, RGBA, альфа 0/255"
+        },
+        {
+          "gate": "G2 палитра",
+          "pass": true,
+          "detail": "цветов 3"
+        },
+        {
+          "gate": "G3 поле",
+          "pass": true,
+          "detail": "поле 2 ≥ 2"
+        },
+        {
+          "gate": "G4 силуэт",
+          "pass": true,
+          "detail": "компонент 1 = 1 ([760])"
+        },
+        {
+          "gate": "G5 топология",
+          "pass": true,
+          "detail": "отверстий 0 = 0 ([], порог 4 px)"
+        },
+        {
+          "gate": "G6 сироты",
+          "pass": true,
+          "detail": "сирот 0"
+        },
+        {
+          "gate": "G7 сходство",
+          "pass": true,
+          "detail": "soft IoU 0.990 ≥ baseline 0.990 − 0.12"
+        },
+        {
+          "gate": "G8 штрих",
+          "pass": true,
+          "detail": "тонких 0.126 ≤ baseline 0.126 + 0.02"
+        }
+      ],
+      "gates_all_pass": true,
+      "nearest_64_eq_2x32": true
+    },
+    "dark": {
+      "candidate": {
+        "ink_pct": 74.22,
+        "soft_iou": 0.9904,
+        "comps": [
+          760
+        ],
+        "holes": [],
+        "stroke": {
+          "thin_frac": 0.126,
+          "ink_px": 760
+        },
+        "margin": 2,
+        "orphans": 0
+      },
+      "baseline": {
+        "ink_pct": 74.22,
+        "soft_iou": 0.9904,
+        "comps": [
+          760
+        ],
+        "holes": [],
+        "stroke": {
+          "thin_frac": 0.126,
+          "ink_px": 760
+        },
+        "margin": 2,
+        "orphans": 0
+      },
+      "grid": 32,
+      "min_hole_area": 4,
+      "candidate_colors": [
+        "8B5A2B",
+        "C9955C",
+        "E9C08C"
+      ],
+      "ref": "design:/tests/icon_refs/ui_stop.png",
+      "margin": 2,
+      "silhouette": false,
+      "gates": [
+        {
+          "gate": "G1 файл",
+          "pass": true,
+          "detail": "32×32, RGBA, альфа 0/255"
+        },
+        {
+          "gate": "G2 палитра",
+          "pass": true,
+          "detail": "цветов 3"
+        },
+        {
+          "gate": "G3 поле",
+          "pass": true,
+          "detail": "поле 2 ≥ 2"
+        },
+        {
+          "gate": "G4 силуэт",
+          "pass": true,
+          "detail": "компонент 1 = 1 ([760])"
+        },
+        {
+          "gate": "G5 топология",
+          "pass": true,
+          "detail": "отверстий 0 = 0 ([], порог 4 px)"
+        },
+        {
+          "gate": "G6 сироты",
+          "pass": true,
+          "detail": "сирот 0"
+        },
+        {
+          "gate": "G7 сходство",
+          "pass": true,
+          "detail": "soft IoU 0.990 ≥ baseline 0.990 − 0.12"
+        },
+        {
+          "gate": "G8 штрих",
+          "pass": true,
+          "detail": "тонких 0.126 ≤ baseline 0.126 + 0.02"
+        }
+      ],
+      "gates_all_pass": true,
+      "nearest_64_eq_2x32": true
+    }
+  },
+  "refresh": {
+    "light": {
+      "candidate": {
+        "ink_pct": 29.49,
+        "soft_iou": 0.8936,
+        "comps": [
+          302
+        ],
+        "holes": [],
+        "stroke": {
+          "thin_frac": 0.43,
+          "ink_px": 302
+        },
+        "margin": 2,
+        "orphans": 0
+      },
+      "baseline": {
+        "ink_pct": 29.49,
+        "soft_iou": 0.8936,
+        "comps": [
+          302
+        ],
+        "holes": [],
+        "stroke": {
+          "thin_frac": 0.43,
+          "ink_px": 302
+        },
+        "margin": 2,
+        "orphans": 0
+      },
+      "grid": 32,
+      "min_hole_area": 4,
+      "candidate_colors": [
+        "8B5A2B",
+        "B97F45"
+      ],
+      "ref": "design:/tests/icon_refs/ui_refresh.png",
+      "margin": 2,
+      "silhouette": false,
+      "gates": [
+        {
+          "gate": "G1 файл",
+          "pass": true,
+          "detail": "32×32, RGBA, альфа 0/255"
+        },
+        {
+          "gate": "G2 палитра",
+          "pass": true,
+          "detail": "цветов 2"
+        },
+        {
+          "gate": "G3 поле",
+          "pass": true,
+          "detail": "поле 2 ≥ 2"
+        },
+        {
+          "gate": "G4 силуэт",
+          "pass": true,
+          "detail": "компонент 1 = 1 ([302])"
+        },
+        {
+          "gate": "G5 топология",
+          "pass": true,
+          "detail": "отверстий 0 = 0 ([], порог 4 px)"
+        },
+        {
+          "gate": "G6 сироты",
+          "pass": true,
+          "detail": "сирот 0"
+        },
+        {
+          "gate": "G7 сходство",
+          "pass": true,
+          "detail": "soft IoU 0.894 ≥ baseline 0.894 − 0.12"
+        },
+        {
+          "gate": "G8 штрих",
+          "pass": true,
+          "detail": "тонких 0.430 ≤ baseline 0.430 + 0.02"
+        }
+      ],
+      "gates_all_pass": true,
+      "nearest_64_eq_2x32": true
+    },
+    "dark": {
+      "candidate": {
+        "ink_pct": 29.49,
+        "soft_iou": 0.8936,
+        "comps": [
+          302
+        ],
+        "holes": [],
+        "stroke": {
+          "thin_frac": 0.43,
+          "ink_px": 302
+        },
+        "margin": 2,
+        "orphans": 0
+      },
+      "baseline": {
+        "ink_pct": 29.49,
+        "soft_iou": 0.8936,
+        "comps": [
+          302
+        ],
+        "holes": [],
+        "stroke": {
+          "thin_frac": 0.43,
+          "ink_px": 302
+        },
+        "margin": 2,
+        "orphans": 0
+      },
+      "grid": 32,
+      "min_hole_area": 4,
+      "candidate_colors": [
+        "C9955C",
+        "E9C08C"
+      ],
+      "ref": "design:/tests/icon_refs/ui_refresh.png",
+      "margin": 2,
+      "silhouette": false,
+      "gates": [
+        {
+          "gate": "G1 файл",
+          "pass": true,
+          "detail": "32×32, RGBA, альфа 0/255"
+        },
+        {
+          "gate": "G2 палитра",
+          "pass": true,
+          "detail": "цветов 2"
+        },
+        {
+          "gate": "G3 поле",
+          "pass": true,
+          "detail": "поле 2 ≥ 2"
+        },
+        {
+          "gate": "G4 силуэт",
+          "pass": true,
+          "detail": "компонент 1 = 1 ([302])"
+        },
+        {
+          "gate": "G5 топология",
+          "pass": true,
+          "detail": "отверстий 0 = 0 ([], порог 4 px)"
+        },
+        {
+          "gate": "G6 сироты",
+          "pass": true,
+          "detail": "сирот 0"
+        },
+        {
+          "gate": "G7 сходство",
+          "pass": true,
+          "detail": "soft IoU 0.894 ≥ baseline 0.894 − 0.12"
+        },
+        {
+          "gate": "G8 штрих",
+          "pass": true,
+          "detail": "тонких 0.430 ≤ baseline 0.430 + 0.02"
+        }
+      ],
+      "gates_all_pass": true,
+      "nearest_64_eq_2x32": true
+    }
+  },
+  "search": {
+    "light": {
+      "candidate": {
+        "ink_pct": 24.12,
+        "soft_iou": 0.9064,
+        "comps": [
+          247
+        ],
+        "holes": [
+          101
+        ],
+        "stroke": {
+          "thin_frac": 0.445,
+          "ink_px": 247
+        },
+        "margin": 2,
+        "orphans": 0
+      },
+      "baseline": {
+        "ink_pct": 24.12,
+        "soft_iou": 0.9064,
+        "comps": [
+          247
+        ],
+        "holes": [
+          101
+        ],
+        "stroke": {
+          "thin_frac": 0.445,
+          "ink_px": 247
+        },
+        "margin": 2,
+        "orphans": 0
+      },
+      "grid": 32,
+      "min_hole_area": 4,
+      "candidate_colors": [
+        "4E3117",
+        "8B5A2B",
+        "B97F45"
+      ],
+      "ref": "design:/tests/icon_refs/ui_search.png",
+      "margin": 2,
+      "silhouette": false,
+      "gates": [
+        {
+          "gate": "G1 файл",
+          "pass": true,
+          "detail": "32×32, RGBA, альфа 0/255"
+        },
+        {
+          "gate": "G2 палитра",
+          "pass": true,
+          "detail": "цветов 3"
+        },
+        {
+          "gate": "G3 поле",
+          "pass": true,
+          "detail": "поле 2 ≥ 2"
+        },
+        {
+          "gate": "G4 силуэт",
+          "pass": true,
+          "detail": "компонент 1 = 1 ([247])"
+        },
+        {
+          "gate": "G5 топология",
+          "pass": true,
+          "detail": "отверстий 1 = 1 ([101], порог 4 px)"
+        },
+        {
+          "gate": "G6 сироты",
+          "pass": true,
+          "detail": "сирот 0"
+        },
+        {
+          "gate": "G7 сходство",
+          "pass": true,
+          "detail": "soft IoU 0.906 ≥ baseline 0.906 − 0.12"
+        },
+        {
+          "gate": "G8 штрих",
+          "pass": true,
+          "detail": "тонких 0.445 ≤ baseline 0.445 + 0.02"
+        }
+      ],
+      "gates_all_pass": true,
+      "nearest_64_eq_2x32": true
+    },
+    "dark": {
+      "candidate": {
+        "ink_pct": 24.12,
+        "soft_iou": 0.9064,
+        "comps": [
+          247
+        ],
+        "holes": [
+          101
+        ],
+        "stroke": {
+          "thin_frac": 0.445,
+          "ink_px": 247
+        },
+        "margin": 2,
+        "orphans": 0
+      },
+      "baseline": {
+        "ink_pct": 24.12,
+        "soft_iou": 0.9064,
+        "comps": [
+          247
+        ],
+        "holes": [
+          101
+        ],
+        "stroke": {
+          "thin_frac": 0.445,
+          "ink_px": 247
+        },
+        "margin": 2,
+        "orphans": 0
+      },
+      "grid": 32,
+      "min_hole_area": 4,
+      "candidate_colors": [
+        "8B5A2B",
+        "C9955C",
+        "E9C08C"
+      ],
+      "ref": "design:/tests/icon_refs/ui_search.png",
+      "margin": 2,
+      "silhouette": false,
+      "gates": [
+        {
+          "gate": "G1 файл",
+          "pass": true,
+          "detail": "32×32, RGBA, альфа 0/255"
+        },
+        {
+          "gate": "G2 палитра",
+          "pass": true,
+          "detail": "цветов 3"
+        },
+        {
+          "gate": "G3 поле",
+          "pass": true,
+          "detail": "поле 2 ≥ 2"
+        },
+        {
+          "gate": "G4 силуэт",
+          "pass": true,
+          "detail": "компонент 1 = 1 ([247])"
+        },
+        {
+          "gate": "G5 топология",
+          "pass": true,
+          "detail": "отверстий 1 = 1 ([101], порог 4 px)"
+        },
+        {
+          "gate": "G6 сироты",
+          "pass": true,
+          "detail": "сирот 0"
+        },
+        {
+          "gate": "G7 сходство",
+          "pass": true,
+          "detail": "soft IoU 0.906 ≥ baseline 0.906 − 0.12"
+        },
+        {
+          "gate": "G8 штрих",
+          "pass": true,
+          "detail": "тонких 0.445 ≤ baseline 0.445 + 0.02"
+        }
+      ],
+      "gates_all_pass": true,
+      "nearest_64_eq_2x32": true
+    }
+  },
+  "plus": {
+    "light": {
+      "candidate": {
+        "ink_pct": 20.7,
+        "soft_iou": 0.8711,
+        "comps": [
+          212
+        ],
+        "holes": [],
+        "stroke": {
+          "thin_frac": 0.472,
+          "ink_px": 212
+        },
+        "margin": 2,
+        "orphans": 0
+      },
+      "baseline": {
+        "ink_pct": 20.7,
+        "soft_iou": 0.8711,
+        "comps": [
+          212
+        ],
+        "holes": [],
+        "stroke": {
+          "thin_frac": 0.472,
+          "ink_px": 212
+        },
+        "margin": 2,
+        "orphans": 0
+      },
+      "grid": 32,
+      "min_hole_area": 4,
+      "candidate_colors": [
+        "8B5A2B",
+        "B97F45"
+      ],
+      "ref": "design:/tests/icon_refs/ui_plus.png",
+      "margin": 2,
+      "silhouette": false,
+      "gates": [
+        {
+          "gate": "G1 файл",
+          "pass": true,
+          "detail": "32×32, RGBA, альфа 0/255"
+        },
+        {
+          "gate": "G2 палитра",
+          "pass": true,
+          "detail": "цветов 2"
+        },
+        {
+          "gate": "G3 поле",
+          "pass": true,
+          "detail": "поле 2 ≥ 2"
+        },
+        {
+          "gate": "G4 силуэт",
+          "pass": true,
+          "detail": "компонент 1 = 1 ([212])"
+        },
+        {
+          "gate": "G5 топология",
+          "pass": true,
+          "detail": "отверстий 0 = 0 ([], порог 4 px)"
+        },
+        {
+          "gate": "G6 сироты",
+          "pass": true,
+          "detail": "сирот 0"
+        },
+        {
+          "gate": "G7 сходство",
+          "pass": true,
+          "detail": "soft IoU 0.871 ≥ baseline 0.871 − 0.12"
+        },
+        {
+          "gate": "G8 штрих",
+          "pass": true,
+          "detail": "тонких 0.472 ≤ baseline 0.472 + 0.02"
+        }
+      ],
+      "gates_all_pass": true,
+      "nearest_64_eq_2x32": true
+    },
+    "dark": {
+      "candidate": {
+        "ink_pct": 20.7,
+        "soft_iou": 0.8711,
+        "comps": [
+          212
+        ],
+        "holes": [],
+        "stroke": {
+          "thin_frac": 0.472,
+          "ink_px": 212
+        },
+        "margin": 2,
+        "orphans": 0
+      },
+      "baseline": {
+        "ink_pct": 20.7,
+        "soft_iou": 0.8711,
+        "comps": [
+          212
+        ],
+        "holes": [],
+        "stroke": {
+          "thin_frac": 0.472,
+          "ink_px": 212
+        },
+        "margin": 2,
+        "orphans": 0
+      },
+      "grid": 32,
+      "min_hole_area": 4,
+      "candidate_colors": [
+        "C9955C",
+        "E9C08C"
+      ],
+      "ref": "design:/tests/icon_refs/ui_plus.png",
+      "margin": 2,
+      "silhouette": false,
+      "gates": [
+        {
+          "gate": "G1 файл",
+          "pass": true,
+          "detail": "32×32, RGBA, альфа 0/255"
+        },
+        {
+          "gate": "G2 палитра",
+          "pass": true,
+          "detail": "цветов 2"
+        },
+        {
+          "gate": "G3 поле",
+          "pass": true,
+          "detail": "поле 2 ≥ 2"
+        },
+        {
+          "gate": "G4 силуэт",
+          "pass": true,
+          "detail": "компонент 1 = 1 ([212])"
+        },
+        {
+          "gate": "G5 топология",
+          "pass": true,
+          "detail": "отверстий 0 = 0 ([], порог 4 px)"
+        },
+        {
+          "gate": "G6 сироты",
+          "pass": true,
+          "detail": "сирот 0"
+        },
+        {
+          "gate": "G7 сходство",
+          "pass": true,
+          "detail": "soft IoU 0.871 ≥ baseline 0.871 − 0.12"
+        },
+        {
+          "gate": "G8 штрих",
+          "pass": true,
+          "detail": "тонких 0.472 ≤ baseline 0.472 + 0.02"
+        }
+      ],
+      "gates_all_pass": true,
+      "nearest_64_eq_2x32": true
+    }
+  },
+  "send": {
+    "light": {
+      "candidate": {
+        "ink_pct": 24.51,
+        "soft_iou": 0.9213,
+        "comps": [
+          251
+        ],
+        "holes": [],
+        "stroke": {
+          "thin_frac": 0.287,
+          "ink_px": 251
+        },
+        "margin": 2,
+        "orphans": 0
+      },
+      "baseline": {
+        "ink_pct": 24.61,
+        "soft_iou": 0.9219,
+        "comps": [
+          252
+        ],
+        "holes": [],
+        "stroke": {
+          "thin_frac": 0.29,
+          "ink_px": 252
+        },
+        "margin": 2,
+        "orphans": 1
+      },
+      "grid": 32,
+      "min_hole_area": 4,
+      "candidate_colors": [
+        "8B5A2B",
+        "B97F45"
+      ],
+      "ref": "design:/tests/icon_refs/ui_send.png",
+      "margin": 2,
+      "silhouette": false,
+      "gates": [
+        {
+          "gate": "G1 файл",
+          "pass": true,
+          "detail": "32×32, RGBA, альфа 0/255"
+        },
+        {
+          "gate": "G2 палитра",
+          "pass": true,
+          "detail": "цветов 2"
+        },
+        {
+          "gate": "G3 поле",
+          "pass": true,
+          "detail": "поле 2 ≥ 2"
+        },
+        {
+          "gate": "G4 силуэт",
+          "pass": true,
+          "detail": "компонент 1 = 1 ([251])"
+        },
+        {
+          "gate": "G5 топология",
+          "pass": true,
+          "detail": "отверстий 0 = 0 ([], порог 4 px)"
+        },
+        {
+          "gate": "G6 сироты",
+          "pass": true,
+          "detail": "сирот 0"
+        },
+        {
+          "gate": "G7 сходство",
+          "pass": true,
+          "detail": "soft IoU 0.921 ≥ baseline 0.922 − 0.12"
+        },
+        {
+          "gate": "G8 штрих",
+          "pass": true,
+          "detail": "тонких 0.287 ≤ baseline 0.290 + 0.02"
+        }
+      ],
+      "gates_all_pass": true,
+      "nearest_64_eq_2x32": true
+    },
+    "dark": {
+      "candidate": {
+        "ink_pct": 24.51,
+        "soft_iou": 0.9213,
+        "comps": [
+          251
+        ],
+        "holes": [],
+        "stroke": {
+          "thin_frac": 0.287,
+          "ink_px": 251
+        },
+        "margin": 2,
+        "orphans": 0
+      },
+      "baseline": {
+        "ink_pct": 24.61,
+        "soft_iou": 0.9219,
+        "comps": [
+          252
+        ],
+        "holes": [],
+        "stroke": {
+          "thin_frac": 0.29,
+          "ink_px": 252
+        },
+        "margin": 2,
+        "orphans": 1
+      },
+      "grid": 32,
+      "min_hole_area": 4,
+      "candidate_colors": [
+        "C9955C",
+        "E9C08C"
+      ],
+      "ref": "design:/tests/icon_refs/ui_send.png",
+      "margin": 2,
+      "silhouette": false,
+      "gates": [
+        {
+          "gate": "G1 файл",
+          "pass": true,
+          "detail": "32×32, RGBA, альфа 0/255"
+        },
+        {
+          "gate": "G2 палитра",
+          "pass": true,
+          "detail": "цветов 2"
+        },
+        {
+          "gate": "G3 поле",
+          "pass": true,
+          "detail": "поле 2 ≥ 2"
+        },
+        {
+          "gate": "G4 силуэт",
+          "pass": true,
+          "detail": "компонент 1 = 1 ([251])"
+        },
+        {
+          "gate": "G5 топология",
+          "pass": true,
+          "detail": "отверстий 0 = 0 ([], порог 4 px)"
+        },
+        {
+          "gate": "G6 сироты",
+          "pass": true,
+          "detail": "сирот 0"
+        },
+        {
+          "gate": "G7 сходство",
+          "pass": true,
+          "detail": "soft IoU 0.921 ≥ baseline 0.922 − 0.12"
+        },
+        {
+          "gate": "G8 штрих",
+          "pass": true,
+          "detail": "тонких 0.287 ≤ baseline 0.290 + 0.02"
+        }
+      ],
+      "gates_all_pass": true,
+      "nearest_64_eq_2x32": true
+    }
+  },
+  "pwd": {
+    "light": {
+      "candidate": {
+        "ink_pct": 54.2,
+        "soft_iou": 0.978,
+        "comps": [
+          555
+        ],
+        "holes": [],
+        "stroke": {
+          "thin_frac": 0.157,
+          "ink_px": 555
+        },
+        "margin": 2,
+        "orphans": 0
+      },
+      "baseline": {
+        "ink_pct": 54.2,
+        "soft_iou": 0.978,
+        "comps": [
+          555
+        ],
+        "holes": [],
+        "stroke": {
+          "thin_frac": 0.157,
+          "ink_px": 555
+        },
+        "margin": 2,
+        "orphans": 0
+      },
+      "grid": 32,
+      "min_hole_area": 4,
+      "candidate_colors": [
+        "4E3117",
+        "8B5A2B",
+        "B97F45"
+      ],
+      "ref": "design:/tests/icon_refs/ui_pwd.png",
+      "margin": 2,
+      "silhouette": false,
+      "gates": [
+        {
+          "gate": "G1 файл",
+          "pass": true,
+          "detail": "32×32, RGBA, альфа 0/255"
+        },
+        {
+          "gate": "G2 палитра",
+          "pass": true,
+          "detail": "цветов 3"
+        },
+        {
+          "gate": "G3 поле",
+          "pass": true,
+          "detail": "поле 2 ≥ 2"
+        },
+        {
+          "gate": "G4 силуэт",
+          "pass": true,
+          "detail": "компонент 1 = 1 ([555])"
+        },
+        {
+          "gate": "G5 топология",
+          "pass": true,
+          "detail": "отверстий 0 = 0 ([], порог 4 px)"
+        },
+        {
+          "gate": "G6 сироты",
+          "pass": true,
+          "detail": "сирот 0"
+        },
+        {
+          "gate": "G7 сходство",
+          "pass": true,
+          "detail": "soft IoU 0.978 ≥ baseline 0.978 − 0.12"
+        },
+        {
+          "gate": "G8 штрих",
+          "pass": true,
+          "detail": "тонких 0.157 ≤ baseline 0.157 + 0.02"
+        }
+      ],
+      "gates_all_pass": true,
+      "nearest_64_eq_2x32": true
+    },
+    "dark": {
+      "candidate": {
+        "ink_pct": 54.2,
+        "soft_iou": 0.978,
+        "comps": [
+          555
+        ],
+        "holes": [],
+        "stroke": {
+          "thin_frac": 0.157,
+          "ink_px": 555
+        },
+        "margin": 2,
+        "orphans": 0
+      },
+      "baseline": {
+        "ink_pct": 54.2,
+        "soft_iou": 0.978,
+        "comps": [
+          555
+        ],
+        "holes": [],
+        "stroke": {
+          "thin_frac": 0.157,
+          "ink_px": 555
+        },
+        "margin": 2,
+        "orphans": 0
+      },
+      "grid": 32,
+      "min_hole_area": 4,
+      "candidate_colors": [
+        "8B5A2B",
+        "C9955C",
+        "E9C08C"
+      ],
+      "ref": "design:/tests/icon_refs/ui_pwd.png",
+      "margin": 2,
+      "silhouette": false,
+      "gates": [
+        {
+          "gate": "G1 файл",
+          "pass": true,
+          "detail": "32×32, RGBA, альфа 0/255"
+        },
+        {
+          "gate": "G2 палитра",
+          "pass": true,
+          "detail": "цветов 3"
+        },
+        {
+          "gate": "G3 поле",
+          "pass": true,
+          "detail": "поле 2 ≥ 2"
+        },
+        {
+          "gate": "G4 силуэт",
+          "pass": true,
+          "detail": "компонент 1 = 1 ([555])"
+        },
+        {
+          "gate": "G5 топология",
+          "pass": true,
+          "detail": "отверстий 0 = 0 ([], порог 4 px)"
+        },
+        {
+          "gate": "G6 сироты",
+          "pass": true,
+          "detail": "сирот 0"
+        },
+        {
+          "gate": "G7 сходство",
+          "pass": true,
+          "detail": "soft IoU 0.978 ≥ baseline 0.978 − 0.12"
+        },
+        {
+          "gate": "G8 штрих",
+          "pass": true,
+          "detail": "тонких 0.157 ≤ baseline 0.157 + 0.02"
+        }
+      ],
+      "gates_all_pass": true,
+      "nearest_64_eq_2x32": true
+    }
+  },
+  "last": {
+    "light": {
+      "candidate": {
+        "ink_pct": 40.14,
+        "soft_iou": 0.9029,
+        "comps": [
+          411
+        ],
+        "holes": [
+          168,
+          37
+        ],
+        "stroke": {
+          "thin_frac": 0.384,
+          "ink_px": 411
+        },
+        "margin": 2,
+        "orphans": 0
+      },
+      "baseline": {
+        "ink_pct": 40.14,
+        "soft_iou": 0.9029,
+        "comps": [
+          411
+        ],
+        "holes": [
+          168,
+          37
+        ],
+        "stroke": {
+          "thin_frac": 0.384,
+          "ink_px": 411
+        },
+        "margin": 2,
+        "orphans": 0
+      },
+      "grid": 32,
+      "min_hole_area": 4,
+      "candidate_colors": [
+        "4E3117",
+        "8B5A2B",
+        "B97F45"
+      ],
+      "ref": "design:/tests/icon_refs/ui_last.png",
+      "margin": 2,
+      "silhouette": false,
+      "gates": [
+        {
+          "gate": "G1 файл",
+          "pass": true,
+          "detail": "32×32, RGBA, альфа 0/255"
+        },
+        {
+          "gate": "G2 палитра",
+          "pass": true,
+          "detail": "цветов 3"
+        },
+        {
+          "gate": "G3 поле",
+          "pass": true,
+          "detail": "поле 2 ≥ 2"
+        },
+        {
+          "gate": "G4 силуэт",
+          "pass": true,
+          "detail": "компонент 1 = 1 ([411])"
+        },
+        {
+          "gate": "G5 топология",
+          "pass": true,
+          "detail": "отверстий 2 = 2 ([168, 37], порог 4 px)"
+        },
+        {
+          "gate": "G6 сироты",
+          "pass": true,
+          "detail": "сирот 0"
+        },
+        {
+          "gate": "G7 сходство",
+          "pass": true,
+          "detail": "soft IoU 0.903 ≥ baseline 0.903 − 0.12"
+        },
+        {
+          "gate": "G8 штрих",
+          "pass": true,
+          "detail": "тонких 0.384 ≤ baseline 0.384 + 0.02"
+        }
+      ],
+      "gates_all_pass": true,
+      "nearest_64_eq_2x32": true
+    },
+    "dark": {
+      "candidate": {
+        "ink_pct": 40.14,
+        "soft_iou": 0.9029,
+        "comps": [
+          411
+        ],
+        "holes": [
+          168,
+          37
+        ],
+        "stroke": {
+          "thin_frac": 0.384,
+          "ink_px": 411
+        },
+        "margin": 2,
+        "orphans": 0
+      },
+      "baseline": {
+        "ink_pct": 40.14,
+        "soft_iou": 0.9029,
+        "comps": [
+          411
+        ],
+        "holes": [
+          168,
+          37
+        ],
+        "stroke": {
+          "thin_frac": 0.384,
+          "ink_px": 411
+        },
+        "margin": 2,
+        "orphans": 0
+      },
+      "grid": 32,
+      "min_hole_area": 4,
+      "candidate_colors": [
+        "8B5A2B",
+        "C9955C",
+        "E9C08C"
+      ],
+      "ref": "design:/tests/icon_refs/ui_last.png",
+      "margin": 2,
+      "silhouette": false,
+      "gates": [
+        {
+          "gate": "G1 файл",
+          "pass": true,
+          "detail": "32×32, RGBA, альфа 0/255"
+        },
+        {
+          "gate": "G2 палитра",
+          "pass": true,
+          "detail": "цветов 3"
+        },
+        {
+          "gate": "G3 поле",
+          "pass": true,
+          "detail": "поле 2 ≥ 2"
+        },
+        {
+          "gate": "G4 силуэт",
+          "pass": true,
+          "detail": "компонент 1 = 1 ([411])"
+        },
+        {
+          "gate": "G5 топология",
+          "pass": true,
+          "detail": "отверстий 2 = 2 ([168, 37], порог 4 px)"
+        },
+        {
+          "gate": "G6 сироты",
+          "pass": true,
+          "detail": "сирот 0"
+        },
+        {
+          "gate": "G7 сходство",
+          "pass": true,
+          "detail": "soft IoU 0.903 ≥ baseline 0.903 − 0.12"
+        },
+        {
+          "gate": "G8 штрих",
+          "pass": true,
+          "detail": "тонких 0.384 ≤ baseline 0.384 + 0.02"
+        }
+      ],
+      "gates_all_pass": true,
+      "nearest_64_eq_2x32": true
+    }
+  },
+  "compact": {
+    "light": {
+      "candidate": {
+        "ink_pct": 23.63,
+        "soft_iou": 0.8976,
+        "comps": [
+          92,
+          75,
+          75
+        ],
+        "holes": [],
+        "stroke": {
+          "thin_frac": 0.455,
+          "ink_px": 242
+        },
+        "margin": 2,
+        "orphans": 0
+      },
+      "baseline": {
+        "ink_pct": 23.63,
+        "soft_iou": 0.8976,
+        "comps": [
+          92,
+          75,
+          75
+        ],
+        "holes": [],
+        "stroke": {
+          "thin_frac": 0.455,
+          "ink_px": 242
+        },
+        "margin": 2,
+        "orphans": 0
+      },
+      "grid": 32,
+      "min_hole_area": 4,
+      "candidate_colors": [
+        "4E3117",
+        "8B5A2B",
+        "B97F45"
+      ],
+      "ref": "design:/tests/icon_refs/ui_compact.png",
+      "margin": 2,
+      "silhouette": false,
+      "gates": [
+        {
+          "gate": "G1 файл",
+          "pass": true,
+          "detail": "32×32, RGBA, альфа 0/255"
+        },
+        {
+          "gate": "G2 палитра",
+          "pass": true,
+          "detail": "цветов 3"
+        },
+        {
+          "gate": "G3 поле",
+          "pass": true,
+          "detail": "поле 2 ≥ 2"
+        },
+        {
+          "gate": "G4 силуэт",
+          "pass": true,
+          "detail": "компонент 3 = 3 ([92, 75, 75])"
+        },
+        {
+          "gate": "G5 топология",
+          "pass": true,
+          "detail": "отверстий 0 = 0 ([], порог 4 px)"
+        },
+        {
+          "gate": "G6 сироты",
+          "pass": true,
+          "detail": "сирот 0"
+        },
+        {
+          "gate": "G7 сходство",
+          "pass": true,
+          "detail": "soft IoU 0.898 ≥ baseline 0.898 − 0.12"
+        },
+        {
+          "gate": "G8 штрих",
+          "pass": true,
+          "detail": "тонких 0.455 ≤ baseline 0.455 + 0.02"
+        }
+      ],
+      "gates_all_pass": true,
+      "nearest_64_eq_2x32": true
+    },
+    "dark": {
+      "candidate": {
+        "ink_pct": 23.63,
+        "soft_iou": 0.8976,
+        "comps": [
+          92,
+          75,
+          75
+        ],
+        "holes": [],
+        "stroke": {
+          "thin_frac": 0.455,
+          "ink_px": 242
+        },
+        "margin": 2,
+        "orphans": 0
+      },
+      "baseline": {
+        "ink_pct": 23.63,
+        "soft_iou": 0.8976,
+        "comps": [
+          92,
+          75,
+          75
+        ],
+        "holes": [],
+        "stroke": {
+          "thin_frac": 0.455,
+          "ink_px": 242
+        },
+        "margin": 2,
+        "orphans": 0
+      },
+      "grid": 32,
+      "min_hole_area": 4,
+      "candidate_colors": [
+        "8B5A2B",
+        "C9955C",
+        "E9C08C"
+      ],
+      "ref": "design:/tests/icon_refs/ui_compact.png",
+      "margin": 2,
+      "silhouette": false,
+      "gates": [
+        {
+          "gate": "G1 файл",
+          "pass": true,
+          "detail": "32×32, RGBA, альфа 0/255"
+        },
+        {
+          "gate": "G2 палитра",
+          "pass": true,
+          "detail": "цветов 3"
+        },
+        {
+          "gate": "G3 поле",
+          "pass": true,
+          "detail": "поле 2 ≥ 2"
+        },
+        {
+          "gate": "G4 силуэт",
+          "pass": true,
+          "detail": "компонент 3 = 3 ([92, 75, 75])"
+        },
+        {
+          "gate": "G5 топология",
+          "pass": true,
+          "detail": "отверстий 0 = 0 ([], порог 4 px)"
+        },
+        {
+          "gate": "G6 сироты",
+          "pass": true,
+          "detail": "сирот 0"
+        },
+        {
+          "gate": "G7 сходство",
+          "pass": true,
+          "detail": "soft IoU 0.898 ≥ baseline 0.898 − 0.12"
+        },
+        {
+          "gate": "G8 штрих",
+          "pass": true,
+          "detail": "тонких 0.455 ≤ baseline 0.455 + 0.02"
+        }
+      ],
+      "gates_all_pass": true,
+      "nearest_64_eq_2x32": true
+    }
+  },
+  "context": {
+    "light": {
+      "candidate": {
+        "ink_pct": 33.59,
+        "soft_iou": 0.8873,
+        "comps": [
+          170,
+          88,
+          86
+        ],
+        "holes": [],
+        "stroke": {
+          "thin_frac": 0.459,
+          "ink_px": 344
+        },
+        "margin": 2,
+        "orphans": 0
+      },
+      "baseline": {
+        "ink_pct": 33.59,
+        "soft_iou": 0.8873,
+        "comps": [
+          170,
+          88,
+          86
+        ],
+        "holes": [],
+        "stroke": {
+          "thin_frac": 0.459,
+          "ink_px": 344
+        },
+        "margin": 2,
+        "orphans": 0
+      },
+      "grid": 32,
+      "min_hole_area": 4,
+      "candidate_colors": [
+        "4E3117",
+        "8B5A2B",
+        "B97F45"
+      ],
+      "ref": "design:/tests/icon_refs/ui_context.png",
+      "margin": 2,
+      "silhouette": false,
+      "gates": [
+        {
+          "gate": "G1 файл",
+          "pass": true,
+          "detail": "32×32, RGBA, альфа 0/255"
+        },
+        {
+          "gate": "G2 палитра",
+          "pass": true,
+          "detail": "цветов 3"
+        },
+        {
+          "gate": "G3 поле",
+          "pass": true,
+          "detail": "поле 2 ≥ 2"
+        },
+        {
+          "gate": "G4 силуэт",
+          "pass": true,
+          "detail": "компонент 3 = 3 ([170, 88, 86])"
+        },
+        {
+          "gate": "G5 топология",
+          "pass": true,
+          "detail": "отверстий 0 = 0 ([], порог 4 px)"
+        },
+        {
+          "gate": "G6 сироты",
+          "pass": true,
+          "detail": "сирот 0"
+        },
+        {
+          "gate": "G7 сходство",
+          "pass": true,
+          "detail": "soft IoU 0.887 ≥ baseline 0.887 − 0.12"
+        },
+        {
+          "gate": "G8 штрих",
+          "pass": true,
+          "detail": "тонких 0.459 ≤ baseline 0.459 + 0.02"
+        }
+      ],
+      "gates_all_pass": true,
+      "nearest_64_eq_2x32": true
+    },
+    "dark": {
+      "candidate": {
+        "ink_pct": 33.59,
+        "soft_iou": 0.8873,
+        "comps": [
+          170,
+          88,
+          86
+        ],
+        "holes": [],
+        "stroke": {
+          "thin_frac": 0.459,
+          "ink_px": 344
+        },
+        "margin": 2,
+        "orphans": 0
+      },
+      "baseline": {
+        "ink_pct": 33.59,
+        "soft_iou": 0.8873,
+        "comps": [
+          170,
+          88,
+          86
+        ],
+        "holes": [],
+        "stroke": {
+          "thin_frac": 0.459,
+          "ink_px": 344
+        },
+        "margin": 2,
+        "orphans": 0
+      },
+      "grid": 32,
+      "min_hole_area": 4,
+      "candidate_colors": [
+        "8B5A2B",
+        "C9955C",
+        "E9C08C"
+      ],
+      "ref": "design:/tests/icon_refs/ui_context.png",
+      "margin": 2,
+      "silhouette": false,
+      "gates": [
+        {
+          "gate": "G1 файл",
+          "pass": true,
+          "detail": "32×32, RGBA, альфа 0/255"
+        },
+        {
+          "gate": "G2 палитра",
+          "pass": true,
+          "detail": "цветов 3"
+        },
+        {
+          "gate": "G3 поле",
+          "pass": true,
+          "detail": "поле 2 ≥ 2"
+        },
+        {
+          "gate": "G4 силуэт",
+          "pass": true,
+          "detail": "компонент 3 = 3 ([170, 88, 86])"
+        },
+        {
+          "gate": "G5 топология",
+          "pass": true,
+          "detail": "отверстий 0 = 0 ([], порог 4 px)"
+        },
+        {
+          "gate": "G6 сироты",
+          "pass": true,
+          "detail": "сирот 0"
+        },
+        {
+          "gate": "G7 сходство",
+          "pass": true,
+          "detail": "soft IoU 0.887 ≥ baseline 0.887 − 0.12"
+        },
+        {
+          "gate": "G8 штрих",
+          "pass": true,
+          "detail": "тонких 0.459 ≤ baseline 0.459 + 0.02"
+        }
+      ],
+      "gates_all_pass": true,
+      "nearest_64_eq_2x32": true
+    }
+  },
+  "stats": {
+    "light": {
+      "candidate": {
+        "ink_pct": 35.64,
+        "soft_iou": 0.9051,
+        "comps": [
+          140,
+          100,
+          75,
+          50
+        ],
+        "holes": [],
+        "stroke": {
+          "thin_frac": 0.466,
+          "ink_px": 365
+        },
+        "margin": 2,
+        "orphans": 0
+      },
+      "baseline": {
+        "ink_pct": 35.64,
+        "soft_iou": 0.9051,
+        "comps": [
+          140,
+          100,
+          75,
+          50
+        ],
+        "holes": [],
+        "stroke": {
+          "thin_frac": 0.466,
+          "ink_px": 365
+        },
+        "margin": 2,
+        "orphans": 0
+      },
+      "grid": 32,
+      "min_hole_area": 4,
+      "candidate_colors": [
+        "4E3117",
+        "8B5A2B",
+        "B97F45"
+      ],
+      "ref": "design:/tests/icon_refs/ui_stats.png",
+      "margin": 2,
+      "silhouette": false,
+      "gates": [
+        {
+          "gate": "G1 файл",
+          "pass": true,
+          "detail": "32×32, RGBA, альфа 0/255"
+        },
+        {
+          "gate": "G2 палитра",
+          "pass": true,
+          "detail": "цветов 3"
+        },
+        {
+          "gate": "G3 поле",
+          "pass": true,
+          "detail": "поле 2 ≥ 2"
+        },
+        {
+          "gate": "G4 силуэт",
+          "pass": true,
+          "detail": "компонент 4 = 4 ([140, 100, 75, 50])"
+        },
+        {
+          "gate": "G5 топология",
+          "pass": true,
+          "detail": "отверстий 0 = 0 ([], порог 4 px)"
+        },
+        {
+          "gate": "G6 сироты",
+          "pass": true,
+          "detail": "сирот 0"
+        },
+        {
+          "gate": "G7 сходство",
+          "pass": true,
+          "detail": "soft IoU 0.905 ≥ baseline 0.905 − 0.12"
+        },
+        {
+          "gate": "G8 штрих",
+          "pass": true,
+          "detail": "тонких 0.466 ≤ baseline 0.466 + 0.02"
+        }
+      ],
+      "gates_all_pass": true,
+      "nearest_64_eq_2x32": true
+    },
+    "dark": {
+      "candidate": {
+        "ink_pct": 35.64,
+        "soft_iou": 0.9051,
+        "comps": [
+          140,
+          100,
+          75,
+          50
+        ],
+        "holes": [],
+        "stroke": {
+          "thin_frac": 0.466,
+          "ink_px": 365
+        },
+        "margin": 2,
+        "orphans": 0
+      },
+      "baseline": {
+        "ink_pct": 35.64,
+        "soft_iou": 0.9051,
+        "comps": [
+          140,
+          100,
+          75,
+          50
+        ],
+        "holes": [],
+        "stroke": {
+          "thin_frac": 0.466,
+          "ink_px": 365
+        },
+        "margin": 2,
+        "orphans": 0
+      },
+      "grid": 32,
+      "min_hole_area": 4,
+      "candidate_colors": [
+        "8B5A2B",
+        "C9955C",
+        "E9C08C"
+      ],
+      "ref": "design:/tests/icon_refs/ui_stats.png",
+      "margin": 2,
+      "silhouette": false,
+      "gates": [
+        {
+          "gate": "G1 файл",
+          "pass": true,
+          "detail": "32×32, RGBA, альфа 0/255"
+        },
+        {
+          "gate": "G2 палитра",
+          "pass": true,
+          "detail": "цветов 3"
+        },
+        {
+          "gate": "G3 поле",
+          "pass": true,
+          "detail": "поле 2 ≥ 2"
+        },
+        {
+          "gate": "G4 силуэт",
+          "pass": true,
+          "detail": "компонент 4 = 4 ([140, 100, 75, 50])"
+        },
+        {
+          "gate": "G5 топология",
+          "pass": true,
+          "detail": "отверстий 0 = 0 ([], порог 4 px)"
+        },
+        {
+          "gate": "G6 сироты",
+          "pass": true,
+          "detail": "сирот 0"
+        },
+        {
+          "gate": "G7 сходство",
+          "pass": true,
+          "detail": "soft IoU 0.905 ≥ baseline 0.905 − 0.12"
+        },
+        {
+          "gate": "G8 штрих",
+          "pass": true,
+          "detail": "тонких 0.466 ≤ baseline 0.466 + 0.02"
+        }
+      ],
+      "gates_all_pass": true,
+      "nearest_64_eq_2x32": true
+    }
+  },
+  "enter": {
+    "light": {
+      "candidate": {
+        "ink_pct": 18.85,
+        "soft_iou": 0.9486,
+        "comps": [
+          193
+        ],
+        "holes": [],
+        "stroke": {
+          "thin_frac": 0.446,
+          "ink_px": 193
+        },
+        "margin": 2,
+        "orphans": 0
+      },
+      "baseline": {
+        "ink_pct": 18.85,
+        "soft_iou": 0.9486,
+        "comps": [
+          193
+        ],
+        "holes": [],
+        "stroke": {
+          "thin_frac": 0.446,
+          "ink_px": 193
+        },
+        "margin": 2,
+        "orphans": 0
+      },
+      "grid": 32,
+      "min_hole_area": 4,
+      "candidate_colors": [
+        "8B5A2B",
+        "B97F45"
+      ],
+      "ref": "design:/tests/icon_refs/ui_enter.png",
+      "margin": 2,
+      "silhouette": false,
+      "gates": [
+        {
+          "gate": "G1 файл",
+          "pass": true,
+          "detail": "32×32, RGBA, альфа 0/255"
+        },
+        {
+          "gate": "G2 палитра",
+          "pass": true,
+          "detail": "цветов 2"
+        },
+        {
+          "gate": "G3 поле",
+          "pass": true,
+          "detail": "поле 2 ≥ 2"
+        },
+        {
+          "gate": "G4 силуэт",
+          "pass": true,
+          "detail": "компонент 1 = 1 ([193])"
+        },
+        {
+          "gate": "G5 топология",
+          "pass": true,
+          "detail": "отверстий 0 = 0 ([], порог 4 px)"
+        },
+        {
+          "gate": "G6 сироты",
+          "pass": true,
+          "detail": "сирот 0"
+        },
+        {
+          "gate": "G7 сходство",
+          "pass": true,
+          "detail": "soft IoU 0.949 ≥ baseline 0.949 − 0.12"
+        },
+        {
+          "gate": "G8 штрих",
+          "pass": true,
+          "detail": "тонких 0.446 ≤ baseline 0.446 + 0.02"
+        }
+      ],
+      "gates_all_pass": true,
+      "nearest_64_eq_2x32": true
+    },
+    "dark": {
+      "candidate": {
+        "ink_pct": 18.85,
+        "soft_iou": 0.9486,
+        "comps": [
+          193
+        ],
+        "holes": [],
+        "stroke": {
+          "thin_frac": 0.446,
+          "ink_px": 193
+        },
+        "margin": 2,
+        "orphans": 0
+      },
+      "baseline": {
+        "ink_pct": 18.85,
+        "soft_iou": 0.9486,
+        "comps": [
+          193
+        ],
+        "holes": [],
+        "stroke": {
+          "thin_frac": 0.446,
+          "ink_px": 193
+        },
+        "margin": 2,
+        "orphans": 0
+      },
+      "grid": 32,
+      "min_hole_area": 4,
+      "candidate_colors": [
+        "C9955C",
+        "E9C08C"
+      ],
+      "ref": "design:/tests/icon_refs/ui_enter.png",
+      "margin": 2,
+      "silhouette": false,
+      "gates": [
+        {
+          "gate": "G1 файл",
+          "pass": true,
+          "detail": "32×32, RGBA, альфа 0/255"
+        },
+        {
+          "gate": "G2 палитра",
+          "pass": true,
+          "detail": "цветов 2"
+        },
+        {
+          "gate": "G3 поле",
+          "pass": true,
+          "detail": "поле 2 ≥ 2"
+        },
+        {
+          "gate": "G4 силуэт",
+          "pass": true,
+          "detail": "компонент 1 = 1 ([193])"
+        },
+        {
+          "gate": "G5 топология",
+          "pass": true,
+          "detail": "отверстий 0 = 0 ([], порог 4 px)"
+        },
+        {
+          "gate": "G6 сироты",
+          "pass": true,
+          "detail": "сирот 0"
+        },
+        {
+          "gate": "G7 сходство",
+          "pass": true,
+          "detail": "soft IoU 0.949 ≥ baseline 0.949 − 0.12"
+        },
+        {
+          "gate": "G8 штрих",
+          "pass": true,
+          "detail": "тонких 0.446 ≤ baseline 0.446 + 0.02"
+        }
+      ],
+      "gates_all_pass": true,
+      "nearest_64_eq_2x32": true
+    }
+  },
+  "attach": {
+    "light": {
+      "candidate": {
+        "ink_pct": 29.0,
+        "soft_iou": 0.8642,
+        "comps": [
+          227,
+          70
+        ],
+        "holes": [
+          121
+        ],
+        "stroke": {
+          "thin_frac": 0.508,
+          "ink_px": 297
+        },
+        "margin": 2,
+        "orphans": 0
+      },
+      "baseline": {
+        "ink_pct": 29.0,
+        "soft_iou": 0.8642,
+        "comps": [
+          227,
+          70
+        ],
+        "holes": [
+          121
+        ],
+        "stroke": {
+          "thin_frac": 0.508,
+          "ink_px": 297
+        },
+        "margin": 2,
+        "orphans": 0
+      },
+      "grid": 32,
+      "min_hole_area": 4,
+      "candidate_colors": [
+        "8B5A2B",
+        "B97F45"
+      ],
+      "ref": "design:/tests/icon_refs/ui_attach.png",
+      "margin": 2,
+      "silhouette": false,
+      "gates": [
+        {
+          "gate": "G1 файл",
+          "pass": true,
+          "detail": "32×32, RGBA, альфа 0/255"
+        },
+        {
+          "gate": "G2 палитра",
+          "pass": true,
+          "detail": "цветов 2"
+        },
+        {
+          "gate": "G3 поле",
+          "pass": true,
+          "detail": "поле 2 ≥ 2"
+        },
+        {
+          "gate": "G4 силуэт",
+          "pass": true,
+          "detail": "компонент 2 = 2 ([227, 70])"
+        },
+        {
+          "gate": "G5 топология",
+          "pass": true,
+          "detail": "отверстий 1 = 1 ([121], порог 4 px)"
+        },
+        {
+          "gate": "G6 сироты",
+          "pass": true,
+          "detail": "сирот 0"
+        },
+        {
+          "gate": "G7 сходство",
+          "pass": true,
+          "detail": "soft IoU 0.864 ≥ baseline 0.864 − 0.12"
+        },
+        {
+          "gate": "G8 штрих",
+          "pass": true,
+          "detail": "тонких 0.508 ≤ baseline 0.508 + 0.02"
+        }
+      ],
+      "gates_all_pass": true,
+      "nearest_64_eq_2x32": true
+    },
+    "dark": {
+      "candidate": {
+        "ink_pct": 29.0,
+        "soft_iou": 0.8642,
+        "comps": [
+          227,
+          70
+        ],
+        "holes": [
+          121
+        ],
+        "stroke": {
+          "thin_frac": 0.508,
+          "ink_px": 297
+        },
+        "margin": 2,
+        "orphans": 0
+      },
+      "baseline": {
+        "ink_pct": 29.0,
+        "soft_iou": 0.8642,
+        "comps": [
+          227,
+          70
+        ],
+        "holes": [
+          121
+        ],
+        "stroke": {
+          "thin_frac": 0.508,
+          "ink_px": 297
+        },
+        "margin": 2,
+        "orphans": 0
+      },
+      "grid": 32,
+      "min_hole_area": 4,
+      "candidate_colors": [
+        "C9955C",
+        "E9C08C"
+      ],
+      "ref": "design:/tests/icon_refs/ui_attach.png",
+      "margin": 2,
+      "silhouette": false,
+      "gates": [
+        {
+          "gate": "G1 файл",
+          "pass": true,
+          "detail": "32×32, RGBA, альфа 0/255"
+        },
+        {
+          "gate": "G2 палитра",
+          "pass": true,
+          "detail": "цветов 2"
+        },
+        {
+          "gate": "G3 поле",
+          "pass": true,
+          "detail": "поле 2 ≥ 2"
+        },
+        {
+          "gate": "G4 силуэт",
+          "pass": true,
+          "detail": "компонент 2 = 2 ([227, 70])"
+        },
+        {
+          "gate": "G5 топология",
+          "pass": true,
+          "detail": "отверстий 1 = 1 ([121], порог 4 px)"
+        },
+        {
+          "gate": "G6 сироты",
+          "pass": true,
+          "detail": "сирот 0"
+        },
+        {
+          "gate": "G7 сходство",
+          "pass": true,
+          "detail": "soft IoU 0.864 ≥ baseline 0.864 − 0.12"
+        },
+        {
+          "gate": "G8 штрих",
+          "pass": true,
+          "detail": "тонких 0.508 ≤ baseline 0.508 + 0.02"
+        }
+      ],
+      "gates_all_pass": true,
+      "nearest_64_eq_2x32": true
+    }
+  },
+  "photo": {
+    "light": {
+      "candidate": {
+        "ink_pct": 45.02,
+        "soft_iou": 0.9484,
+        "comps": [
+          461
+        ],
+        "holes": [
+          147,
+          24
+        ],
+        "stroke": {
+          "thin_frac": 0.349,
+          "ink_px": 461
+        },
+        "margin": 2,
+        "orphans": 0
+      },
+      "baseline": {
+        "ink_pct": 45.02,
+        "soft_iou": 0.9484,
+        "comps": [
+          461
+        ],
+        "holes": [
+          147,
+          24
+        ],
+        "stroke": {
+          "thin_frac": 0.349,
+          "ink_px": 461
+        },
+        "margin": 2,
+        "orphans": 0
+      },
+      "grid": 32,
+      "min_hole_area": 4,
+      "candidate_colors": [
+        "4E3117",
+        "8B5A2B",
+        "B97F45"
+      ],
+      "ref": "design:/tests/icon_refs/ui_photo.png",
+      "margin": 2,
+      "silhouette": false,
+      "gates": [
+        {
+          "gate": "G1 файл",
+          "pass": true,
+          "detail": "32×32, RGBA, альфа 0/255"
+        },
+        {
+          "gate": "G2 палитра",
+          "pass": true,
+          "detail": "цветов 3"
+        },
+        {
+          "gate": "G3 поле",
+          "pass": true,
+          "detail": "поле 2 ≥ 2"
+        },
+        {
+          "gate": "G4 силуэт",
+          "pass": true,
+          "detail": "компонент 1 = 1 ([461])"
+        },
+        {
+          "gate": "G5 топология",
+          "pass": true,
+          "detail": "отверстий 2 = 2 ([147, 24], порог 4 px)"
+        },
+        {
+          "gate": "G6 сироты",
+          "pass": true,
+          "detail": "сирот 0"
+        },
+        {
+          "gate": "G7 сходство",
+          "pass": true,
+          "detail": "soft IoU 0.948 ≥ baseline 0.948 − 0.12"
+        },
+        {
+          "gate": "G8 штрих",
+          "pass": true,
+          "detail": "тонких 0.349 ≤ baseline 0.349 + 0.02"
+        }
+      ],
+      "gates_all_pass": true,
+      "nearest_64_eq_2x32": true
+    },
+    "dark": {
+      "candidate": {
+        "ink_pct": 45.02,
+        "soft_iou": 0.9484,
+        "comps": [
+          461
+        ],
+        "holes": [
+          147,
+          24
+        ],
+        "stroke": {
+          "thin_frac": 0.349,
+          "ink_px": 461
+        },
+        "margin": 2,
+        "orphans": 0
+      },
+      "baseline": {
+        "ink_pct": 45.02,
+        "soft_iou": 0.9484,
+        "comps": [
+          461
+        ],
+        "holes": [
+          147,
+          24
+        ],
+        "stroke": {
+          "thin_frac": 0.349,
+          "ink_px": 461
+        },
+        "margin": 2,
+        "orphans": 0
+      },
+      "grid": 32,
+      "min_hole_area": 4,
+      "candidate_colors": [
+        "8B5A2B",
+        "C9955C",
+        "E9C08C"
+      ],
+      "ref": "design:/tests/icon_refs/ui_photo.png",
+      "margin": 2,
+      "silhouette": false,
+      "gates": [
+        {
+          "gate": "G1 файл",
+          "pass": true,
+          "detail": "32×32, RGBA, альфа 0/255"
+        },
+        {
+          "gate": "G2 палитра",
+          "pass": true,
+          "detail": "цветов 3"
+        },
+        {
+          "gate": "G3 поле",
+          "pass": true,
+          "detail": "поле 2 ≥ 2"
+        },
+        {
+          "gate": "G4 силуэт",
+          "pass": true,
+          "detail": "компонент 1 = 1 ([461])"
+        },
+        {
+          "gate": "G5 топология",
+          "pass": true,
+          "detail": "отверстий 2 = 2 ([147, 24], порог 4 px)"
+        },
+        {
+          "gate": "G6 сироты",
+          "pass": true,
+          "detail": "сирот 0"
+        },
+        {
+          "gate": "G7 сходство",
+          "pass": true,
+          "detail": "soft IoU 0.948 ≥ baseline 0.948 − 0.12"
+        },
+        {
+          "gate": "G8 штрих",
+          "pass": true,
+          "detail": "тонких 0.349 ≤ baseline 0.349 + 0.02"
+        }
+      ],
+      "gates_all_pass": true,
+      "nearest_64_eq_2x32": true
+    }
+  },
+  "voice": {
+    "light": {
+      "candidate": {
+        "ink_pct": 18.36,
+        "soft_iou": 0.8364,
+        "comps": [
+          96,
+          92
+        ],
+        "holes": [],
+        "stroke": {
+          "thin_frac": 0.585,
+          "ink_px": 188
+        },
+        "margin": 2,
+        "orphans": 0
+      },
+      "baseline": {
+        "ink_pct": 18.36,
+        "soft_iou": 0.8364,
+        "comps": [
+          96,
+          92
+        ],
+        "holes": [],
+        "stroke": {
+          "thin_frac": 0.585,
+          "ink_px": 188
+        },
+        "margin": 2,
+        "orphans": 0
+      },
+      "grid": 32,
+      "min_hole_area": 4,
+      "candidate_colors": [
+        "4E3117",
+        "8B5A2B",
+        "B97F45"
+      ],
+      "ref": "design:/tests/icon_refs/ui_voice.png",
+      "margin": 2,
+      "silhouette": false,
+      "gates": [
+        {
+          "gate": "G1 файл",
+          "pass": true,
+          "detail": "32×32, RGBA, альфа 0/255"
+        },
+        {
+          "gate": "G2 палитра",
+          "pass": true,
+          "detail": "цветов 3"
+        },
+        {
+          "gate": "G3 поле",
+          "pass": true,
+          "detail": "поле 2 ≥ 2"
+        },
+        {
+          "gate": "G4 силуэт",
+          "pass": true,
+          "detail": "компонент 2 = 2 ([96, 92])"
+        },
+        {
+          "gate": "G5 топология",
+          "pass": true,
+          "detail": "отверстий 0 = 0 ([], порог 4 px)"
+        },
+        {
+          "gate": "G6 сироты",
+          "pass": true,
+          "detail": "сирот 0"
+        },
+        {
+          "gate": "G7 сходство",
+          "pass": true,
+          "detail": "soft IoU 0.836 ≥ baseline 0.836 − 0.12"
+        },
+        {
+          "gate": "G8 штрих",
+          "pass": true,
+          "detail": "тонких 0.585 ≤ baseline 0.585 + 0.02"
+        }
+      ],
+      "gates_all_pass": true,
+      "nearest_64_eq_2x32": true
+    },
+    "dark": {
+      "candidate": {
+        "ink_pct": 18.36,
+        "soft_iou": 0.8364,
+        "comps": [
+          96,
+          92
+        ],
+        "holes": [],
+        "stroke": {
+          "thin_frac": 0.585,
+          "ink_px": 188
+        },
+        "margin": 2,
+        "orphans": 0
+      },
+      "baseline": {
+        "ink_pct": 18.36,
+        "soft_iou": 0.8364,
+        "comps": [
+          96,
+          92
+        ],
+        "holes": [],
+        "stroke": {
+          "thin_frac": 0.585,
+          "ink_px": 188
+        },
+        "margin": 2,
+        "orphans": 0
+      },
+      "grid": 32,
+      "min_hole_area": 4,
+      "candidate_colors": [
+        "8B5A2B",
+        "C9955C",
+        "E9C08C"
+      ],
+      "ref": "design:/tests/icon_refs/ui_voice.png",
+      "margin": 2,
+      "silhouette": false,
+      "gates": [
+        {
+          "gate": "G1 файл",
+          "pass": true,
+          "detail": "32×32, RGBA, альфа 0/255"
+        },
+        {
+          "gate": "G2 палитра",
+          "pass": true,
+          "detail": "цветов 3"
+        },
+        {
+          "gate": "G3 поле",
+          "pass": true,
+          "detail": "поле 2 ≥ 2"
+        },
+        {
+          "gate": "G4 силуэт",
+          "pass": true,
+          "detail": "компонент 2 = 2 ([96, 92])"
+        },
+        {
+          "gate": "G5 топология",
+          "pass": true,
+          "detail": "отверстий 0 = 0 ([], порог 4 px)"
+        },
+        {
+          "gate": "G6 сироты",
+          "pass": true,
+          "detail": "сирот 0"
+        },
+        {
+          "gate": "G7 сходство",
+          "pass": true,
+          "detail": "soft IoU 0.836 ≥ baseline 0.836 − 0.12"
+        },
+        {
+          "gate": "G8 штрих",
+          "pass": true,
+          "detail": "тонких 0.585 ≤ baseline 0.585 + 0.02"
+        }
+      ],
+      "gates_all_pass": true,
+      "nearest_64_eq_2x32": true
+    }
+  },
+  "backend": {
+    "light": {
+      "candidate": {
+        "ink_pct": 64.06,
+        "soft_iou": 0.9443,
+        "comps": [
+          220,
+          218,
+          218
+        ],
+        "holes": [],
+        "stroke": {
+          "thin_frac": 0.293,
+          "ink_px": 656
+        },
+        "margin": 2,
+        "orphans": 0
+      },
+      "baseline": {
+        "ink_pct": 64.06,
+        "soft_iou": 0.9443,
+        "comps": [
+          220,
+          218,
+          218
+        ],
+        "holes": [],
+        "stroke": {
+          "thin_frac": 0.293,
+          "ink_px": 656
+        },
+        "margin": 2,
+        "orphans": 0
+      },
+      "grid": 32,
+      "min_hole_area": 4,
+      "candidate_colors": [
+        "4E3117",
+        "8B5A2B",
+        "B97F45"
+      ],
+      "ref": "design:/tests/icon_refs/ui_backend.png",
+      "margin": 2,
+      "silhouette": false,
+      "gates": [
+        {
+          "gate": "G1 файл",
+          "pass": true,
+          "detail": "32×32, RGBA, альфа 0/255"
+        },
+        {
+          "gate": "G2 палитра",
+          "pass": true,
+          "detail": "цветов 3"
+        },
+        {
+          "gate": "G3 поле",
+          "pass": true,
+          "detail": "поле 2 ≥ 2"
+        },
+        {
+          "gate": "G4 силуэт",
+          "pass": true,
+          "detail": "компонент 3 = 3 ([220, 218, 218])"
+        },
+        {
+          "gate": "G5 топология",
+          "pass": true,
+          "detail": "отверстий 0 = 0 ([], порог 4 px)"
+        },
+        {
+          "gate": "G6 сироты",
+          "pass": true,
+          "detail": "сирот 0"
+        },
+        {
+          "gate": "G7 сходство",
+          "pass": true,
+          "detail": "soft IoU 0.944 ≥ baseline 0.944 − 0.12"
+        },
+        {
+          "gate": "G8 штрих",
+          "pass": true,
+          "detail": "тонких 0.293 ≤ baseline 0.293 + 0.02"
+        }
+      ],
+      "gates_all_pass": true,
+      "nearest_64_eq_2x32": true
+    },
+    "dark": {
+      "candidate": {
+        "ink_pct": 64.06,
+        "soft_iou": 0.9443,
+        "comps": [
+          220,
+          218,
+          218
+        ],
+        "holes": [],
+        "stroke": {
+          "thin_frac": 0.293,
+          "ink_px": 656
+        },
+        "margin": 2,
+        "orphans": 0
+      },
+      "baseline": {
+        "ink_pct": 64.06,
+        "soft_iou": 0.9443,
+        "comps": [
+          220,
+          218,
+          218
+        ],
+        "holes": [],
+        "stroke": {
+          "thin_frac": 0.293,
+          "ink_px": 656
+        },
+        "margin": 2,
+        "orphans": 0
+      },
+      "grid": 32,
+      "min_hole_area": 4,
+      "candidate_colors": [
+        "8B5A2B",
+        "C9955C",
+        "E9C08C"
+      ],
+      "ref": "design:/tests/icon_refs/ui_backend.png",
+      "margin": 2,
+      "silhouette": false,
+      "gates": [
+        {
+          "gate": "G1 файл",
+          "pass": true,
+          "detail": "32×32, RGBA, альфа 0/255"
+        },
+        {
+          "gate": "G2 палитра",
+          "pass": true,
+          "detail": "цветов 3"
+        },
+        {
+          "gate": "G3 поле",
+          "pass": true,
+          "detail": "поле 2 ≥ 2"
+        },
+        {
+          "gate": "G4 силуэт",
+          "pass": true,
+          "detail": "компонент 3 = 3 ([220, 218, 218])"
+        },
+        {
+          "gate": "G5 топология",
+          "pass": true,
+          "detail": "отверстий 0 = 0 ([], порог 4 px)"
+        },
+        {
+          "gate": "G6 сироты",
+          "pass": true,
+          "detail": "сирот 0"
+        },
+        {
+          "gate": "G7 сходство",
+          "pass": true,
+          "detail": "soft IoU 0.944 ≥ baseline 0.944 − 0.12"
+        },
+        {
+          "gate": "G8 штрих",
+          "pass": true,
+          "detail": "тонких 0.293 ≤ baseline 0.293 + 0.02"
+        }
+      ],
+      "gates_all_pass": true,
+      "nearest_64_eq_2x32": true
+    }
+  },
+  "_sprite": {
+    "file": "tgtmux-ui-sprite.webp",
+    "bytes": 3202,
+    "fallback_bytes": 7498,
+    "pixel_equal_50_50": true,
+    "fallback_equal": true,
+    "grid": [
+      25,
+      2
+    ]
+  }
+}

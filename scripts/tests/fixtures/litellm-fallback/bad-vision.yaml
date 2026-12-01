@@ -1,0 +1,18 @@
+# Fixture: vision-модель падает в text-only — запрещено.
+model_list:
+  - model_name: gemini-4-carbon
+    litellm_params:
+      model: gemini/gemini-4-carbon
+      api_key: os.environ/GEMINI_API_KEY
+    model_info:
+      godpack_capabilities: ["text", "tools", "vision"]
+  - model_name: glm-5.1
+    litellm_params:
+      model: openai/glm-5.1
+      api_key: os.environ/GLM_API_KEY
+    model_info:
+      godpack_capabilities: ["text", "tools"]
+
+router_settings:
+  fallbacks:
+    - gemini-4-carbon: [glm-5.1]

@@ -1,0 +1,90 @@
+# Production LiteLLM gateway. No secrets: provider keys are
+# passed via proxies.litellm.env from ~/.godpack.json (0600).
+# Native /v1/messages passthrough requires supported_endpoints; cache TTL
+# needs cache_control_ttl. anthropic-beta requires client header forwarding.
+
+model_list:
+  - model_name: deepseek-flash
+    litellm_params:
+      model: openai/deepseek-flash
+      api_base: https://api.deepseek.com/anthropic
+      api_key: os.environ/DS_API_KEY
+    model_info:
+      supported_endpoints: ["/v1/chat/completions", "/v1/messages"]
+      cache_control_ttl: true
+
+  - model_name: glm-5.1
+    litellm_params:
+      model: openai/glm-5.1
+      api_base: https://api.z.ai/api/anthropic
+      api_key: os.environ/GLM_API_KEY
+    model_info:
+      supported_endpoints: ["/v1/chat/completions", "/v1/messages"]
+      cache_control_ttl: true
+
+  - model_name: glm-4.7-flash
+    litellm_params:
+      model: openai/glm-4.7-flash
+      api_base: https://api.z.ai/api/anthropic
+      api_key: os.environ/GLM_API_KEY
+    model_info:
+      supported_endpoints: ["/v1/chat/completions", "/v1/messages"]
+      cache_control_ttl: true
+
+  - model_name: k3
+    litellm_params:
+      model: openai/k3
+      api_base: https://api.kimi.com/coding
+      api_key: os.environ/KIMI_API_KEY
+    model_info:
+      supported_endpoints: ["/v1/chat/completions", "/v1/messages"]
+      cache_control_ttl: true
+
+  - model_name: kimi-k2.6
+    litellm_params:
+      model: openai/kimi-k2.6
+      api_base: https://api.kimi.com/coding
+      api_key: os.environ/KIMI_API_KEY
+    model_info:
+      supported_endpoints: ["/v1/chat/completions", "/v1/messages"]
+      cache_control_ttl: true
+
+  - model_name: qwen3.7-plus
+    litellm_params:
+      model: openai/qwen3.7-plus
+      api_base: https://token-plan.ap-southeast-1.maas.aliyuncs.com/apps/anthropic
+      api_key: os.environ/QWEN_API_KEY
+    model_info:
+      supported_endpoints: ["/v1/chat/completions", "/v1/messages"]
+      cache_control_ttl: true
+
+  - model_name: qwen/qwen3.8-27b
+    litellm_params:
+      model: openai/qwen/qwen3.8-27b
+      api_base: http://localhost:1234
+      api_key: os.environ/LMSTUDIO_API_KEY
+    model_info:
+      supported_endpoints: ["/v1/chat/completions", "/v1/messages"]
+      cache_control_ttl: true
+
+  - model_name: qwen38-nvfp4
+    litellm_params:
+      model: openai/qwen38-nvfp4
+      api_base: http://127.0.0.1:8003
+      api_key: os.environ/GPU_API_KEY
+    model_info:
+      supported_endpoints: ["/v1/chat/completions", "/v1/messages"]
+      cache_control_ttl: true
+
+  - model_name: gemini-4-carbon
+    litellm_params:
+      model: gemini/gemini-4-carbon
+      api_key: os.environ/GEMINI_API_KEY
+      reasoning_effort: medium
+
+litellm_settings:
+  callbacks: ["prometheus"]
+
+general_settings:
+  master_key: os.environ/LITELLM_MASTER_KEY
+  forward_client_headers_to_llm_api: true

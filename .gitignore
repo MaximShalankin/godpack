@@ -1,34 +1,105 @@
-# If you prefer the allow list template instead of the deny list, see community template:
-# https://github.com/github/gitignore/blob/main/community/Golang/Go.AllowList.gitignore
-#
-# Binaries for programs and plugins
+# Binaries (root only; cmd/godpack is a source directory)
+/godpack
+/tgtmux
 *.exe
-*.exe~
-*.dll
-*.so
-*.dylib
 
-# Test binary, built with `go test -c`
-*.test
+# Test coverage
+coverage.out
 
-# Code coverage profiles and other test artifacts
-*.out
-coverage.html
-coverage.txt
-coverage.xml
-*.coverprofile
-profile.cov
+# IDE
+.idea/
+.vscode/
+*.swp
 
-# Dependency directories (remove the comment below to include it)
-# vendor/
+# Build artifacts
+build/
 
-# Go workspace file
-go.work
-go.work.sum
+# Temporary & donor materials (analysis-only, not project artifacts)
+tmp/
 
-# env file
+# OS files
+.DS_Store
+
+# Local development
+*.local
 .env
 
-# Editor/IDE
-# .idea/
-# .vscode/
+# Claude Code settings
+.claude/
+
+# Local development folders (keep .gitkeep only)
+tickets/*
+!tickets/.gitkeep
+dev_notes/*
+!dev_notes/.gitkeep
+
+# Temporary files
+*.tmp
+*.log
+
+# TTS /audio dependencies
+.venv/
+*.pt
+*.wav
+*.ogg
+*.m4a
+*.mp3
+
+# Documents
+*.pdf
+
+# User attachments (runtime data)
+user_attachments/*
+!user_attachments/.gitkeep
+
+# Telegram outbound test artifacts (runtime data)
+telegram_out/
+vault/.index/
+vault/.kg/
+
+# Machine-specific MCP integration (создаётся vault-core init)
+.mcp.json
+
+# Local godpack state (runtime, never published)
+.godpack.json
+.tgtmux.json
+.godpack-instance.json
+.tgtmux-instance.json
+.godpack/
+.tgtmux/
+
+# Python bytecode
+__pycache__/
+*.pyc
+
+# Owner-local artifacts excluded from the public slice
+out/
+data/
+tech_debt/
+
+# Simulator: runtime artifacts, never committed
+simulator/reports/
+simulator/**/__pycache__/
+simulator/.pytest_cache/
+
+# Simulator build metadata
+simulator/*.egg-info/
+
+# Bookworm: recipes/ — в git, данные прогона — нет
+bookworm/
+
+# local Google API key, never commit
+.env_tmp
+scripts/deploy.local.env
+
+# godpack scaffold (merge)
+*.py[cod]
+# vault-core: индекс — производные данные, пересобираются
+# локальные исходящие артефакты Telegram
+# runtime godpack (generated control paths, instance local-state)
+vault/.lineage/
+vault/.acl/
+simulator/mattermost/data/
+simulator/mattermost/mm-local.sock
+simulator/mattermost/.token
+simulator/reports

@@ -1,0 +1,22 @@
+# Fixture: deployments одного model_name с разными возможностями.
+model_list:
+  - model_name: pool
+    litellm_params:
+      model: openai/pool
+      api_key: os.environ/POOL_KEY
+    model_info:
+      godpack_capabilities: ["text", "tools"]
+  - model_name: pool
+    litellm_params:
+      model: openai/pool
+      api_key: os.environ/POOL_KEY_2
+    model_info:
+      godpack_capabilities: ["text", "tools", "vision"]
+  - model_name: other
+    litellm_params:
+      model: openai/other
+      api_key: os.environ/OTHER_KEY
+
+router_settings:
+  fallbacks:
+    - pool: [other]

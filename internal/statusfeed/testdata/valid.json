@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-10-10T14:00:00+03:00",
+  "writer": {"pid": 4242, "listener_started_at": "2026-10-10T08:30:00+03:00"},
+  "sessions": [
+    {
+      "session_id": "chess_sim",
+      "topic_id": 315337,
+      "state": "question",
+      "state_since": "2026-10-10T13:58:11+03:00",
+      "last_event_at": "2026-10-10T13:58:11+03:00",
+      "backend": "kimi",
+      "peak": false,
+      "summary": "💭 Спрашивает, какой исполнитель для серии",
+      "signals": {"tmux_alive": true, "busy_age_s": 45, "pending": true, "draft": false, "api_error": false}
+    },
+    {
+      "session_id": "home/user/projects/demo",
+      "topic_id": 104601,
+      "state": "working",
+      "state_since": "2026-10-10T13:59:00+03:00",
+      "last_event_at": "2026-10-10T13:59:55+03:00",
+      "backend": "ds",
+      "peak": true,
+      "summary": "",
+      "signals": {"tmux_alive": true, "busy_age_s": 5, "pending": false, "draft": false, "api_error": false}
+    },
+    {
+      "session_id": "vault-core",
+      "topic_id": 390084,
+      "state": "done",
+      "state_since": "2026-10-09T22:10:00+03:00",
+      "last_event_at": "2026-10-09T22:09:41+03:00",
+      "backend": "",
+      "peak": false,
+      "summary": "",
+      "signals": {"tmux_alive": false, "busy_age_s": -1, "pending": false, "draft": false, "api_error": false}
+    },
+    {
+      "session_id": "demo",
+      "topic_id": 0,
+      "state": "unknown",
+      "state_since": "2026-10-10T14:00:00+03:00",
+      "last_event_at": null,
+      "backend": "glm",
+      "peak": false,
+      "summary": "",
+      "signals": {"tmux_alive": true, "busy_age_s": -1, "pending": false, "draft": false, "api_error": false}
+    }
+  ]
+}
